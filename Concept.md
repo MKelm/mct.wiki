@@ -118,12 +118,11 @@ Technology products can be combined with drugs too, e.g. for implantation with a
 
 ## Product purpose and effects
 
-Depending on the product it can have one or more purposes and related effects:
+Depending on the product it can have one or more purposes and related effects, examples:
 - Tracking (+ politics influence = more control for politics, + software markets influence = makes more tracking software possible)
 - Basic package (+ technology markets influence = makes more technology extensions possible)
 - Advertisement (+ advertisement market influence = makes more advertisement projects possible)
 - Drug use (+ mafia / drug market influence = users get addicted to drugs and want to use more drug types)
-and maybe more ...
 
 The high of positive effects depends on the own company market share and the product share in the own company.
 
