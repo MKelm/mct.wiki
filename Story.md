@@ -36,4 +36,4 @@ The game on Earth will have an end, if the player uses the transfer option to Si
 
 ## Chapter 4, expansions to other planets, from 2456:
 
-## Chapter 5, other time universe trade/expansions, from 2575:
+## Chapter 5, other time universes, from 2575:
