@@ -14,3 +14,7 @@ If you want to participate in the wiki and in the issues you need an account onl
 The main projects allows collaborators, you can be a collaborator if you have a high amount of library / code submissions and if the main project needs more maintainers. If you participate the developing progress you will get a credit in the TEAM file, and you will be the copyright holder of your submission(s). On a high amount of wiki / issue submissions it might be hard to determine copyright holders for certain ideas, because it is not clear at every time if every idea has been realized in the game. The TEAM file will contain contributors of important game ideas and a link to the wiki history and issues page as reference for more participants and possible copyright holders.
 
 It needs a lot of work to be done to generate a game with such a large future scope, so helping hands are always good to have here. A higher amount of contributors increases the game quality too. Or the playtime limit can be reduced as far as needed to make the game not to boring at the end, if the extension ideas go out.
+
+Please read the following articles too:
+- Story
+- Concept
