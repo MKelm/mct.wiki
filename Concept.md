@@ -52,6 +52,8 @@ Software is cheaper than technology in general. The sum of all research types wi
 
 A new TL will stop the possibility to get more research points. The player has to reach a new level of influence first, to get research points again with the special research investment every quarter.
 
+An example value for the amount of companies can be 50 companies for each research field and 350 companies overall.
+
 ## First politics extensions and laws for research / technology level
 
 The laws for mass control products are available through the introduction story mainly. But to use further technology levels the player needs more / new laws, e.g. to reduce human and privacy rights.
@@ -83,6 +85,8 @@ Each company will have a mixed share of fields and the whole costs for research 
 
 You can not make illegal research in this market, because the funding companies make their funding into different projects on the market at once and merge different research successes. The risk for illegal operations is to high in relation to the effort of setting up root kits in the funding companies and all related advertisement companies depending on the current project mix of a funding company.
 
+An example for the amount of funding companies can be 50.
+
 ## Drug investments and research
 
 It works like the investments in advertisement funding companies, you can invest in different drug laboratories with different shares of research fields:
@@ -93,26 +97,6 @@ It works like the investments in advertisement funding companies, you can invest
 
 The laboratories market works like the market for advertisement funding companies. Of course the illegal research is not available, because the mafia do not want to install root kits in their own business.
 
-## Chapter 2, from 2084, Silius
+An example for the amount of drug laboratories can be 50. 
 
-**Short description:** New planet and civilizations discovered, mixed market share and research packages, more products and new laws.
-
-… more needs to be translated
-
-## Chapter 3, from 2124, Silius
-
-**Short description:** New possibilities for humans in relation to external policy for external trade, new research packages from other civilisations and more products.
-
-... more needs to be translated
-
-## Chapter 4, from 2356, Silius
-
-**Short description:** New possibilites for external trade, planet to planet control products with more research in satellite/space and more general research packages and products of course.
-
-… more needs to be translated
-
-## Chapter 5, from 2575, Silius and other planets
-
-**Short description:** Expansions to other planets possible, more combinations of market share, research packages and products possible.
-
-… more needs to be translated
+... to be continued ...
