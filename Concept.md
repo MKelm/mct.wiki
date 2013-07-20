@@ -37,7 +37,7 @@ With a certain value of influence the player gets the possibility to get a profi
 
 After the player has done some investments in companies and if the influence value in relation to another company exceeds a certain limit, the player can have access to the research process of the company. The player have to invest a certain budget into the research process of a company every quarter. The player will get research points if he gets access to a success in the research process of a certain company. This research successes will generate research points for the own technology level. But the player will get more research points if the company has a higher rank in a certain market. 
 
-The ranking of companies to make the research process in relation to investments interesting should include an algorithm to change company ranks every quarter a little bit. It can look like a stock ticker with an overview about changes of ranks.
+To make the research process in relation to investments interesting, an algorithm should change company ranks every quarter a little bit. The player can get an overview like a stock ticker about changes of ranks.
 
 The own technology level is splitted into the research types of certain technology/software companies:
 * Computer technics: Research knowledge for own computer technics
