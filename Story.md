@@ -1,3 +1,5 @@
+The story page contains a story for the player on earth and other planets, a story for the "Secret Lizards", a story for politics and mafia on earth an other planets and a story for technology levels.
+
 Note: Read the products article to get more information about technology levels.
 
 ## Chapter 1, Earth, from 1984:
