@@ -17,9 +17,9 @@ The basic functions of the company at the game start are investments into other 
 
 To increase the influence on other companies the player can invest in technology companies for computer, telephone, net infrastructure and satellite/space. The investments in software companies are possible too, which work for intelligence agencies, security solutions or analyse tools. The player can not invest in other companies of the mass control market. But at the start he is the only company for mass control products, this is going to be changed over time.
 
-## Mafia / Politics interactions
+## SL / Mafia / Politics interactions
 
-The player has limited possibilities to interact with politics and mafia at the start. Successfull politics / mafia operations need the contacts from the SL secret society. But the game does not work without the SL secret society connection and if the player has a profit in a quarter the SL secret society will get a share of it to support the benefits of the secret connection.
+The player has limited possibilities to interact with politics and mafia at the start. Successfull politics / mafia operations need the contacts from the SL secret society. But the game does not work without the SL secret society connection and if the player has a profit in a quarter the SL secret society will get a share of it to support the benefits of the secret connection. It might be interesting if the player has a SL influence level too and can unlock some special features there. But the concept does not include this yet.
 
 The influence on politics can be increased by donations. The player can support different law developments by donations and a higher influence can unlock more functions later. Specific (new) laws can have positive effects on the technology and software development process.
 
