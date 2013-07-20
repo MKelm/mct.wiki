@@ -1,3 +1,5 @@
+Note: Read the products article to get more information about technology levels.
+
 ## Chapter 1, Earth, from 1984:
 
 ### Player
