@@ -13,7 +13,9 @@ The basic functions of the company at the game start are investments into other 
 
 To increase the influence on other companies the player can invest in technology companies for computer, telephone, net infrastructure and satellite/space. The investments in software companies are possible too, which work for intelligence agencies, security solutions or analyse tools. The player can not invest in other companies of the mass control market. But at the start he is the only company for mass control products, this is going to be changed over time.
 
-The player has limited possibilities to interact with politics and mafia at the start. If the player has a profit in a quarter the SL secret society will get a share of it.
+## Mafia / Politics interactions
+
+The player has limited possibilities to interact with politics and mafia at the start. Successfull politics / mafia operations needs the contacts from the SL secret society. But the game does not work without the SL secret society connection and if the player has a profit in a quarter the SL secret society will get a share of it to support the benefits of the secret connection.
 
 The influence on politics can be increased by donations. The player can support different law developments by donations and a higher influence can unlock more functions later. Specific (new) laws can have positive effects on the technology and software development process.
 
@@ -23,9 +25,15 @@ Certainly the player risks to get caught by the police through this. This can ha
 
 If the player has no money left the game will end, in every case. The SL secret society is not going to support a member who failed any longer and will start a contract killing, to remove the player and all his experience about the secret society.
 
+## Profitsharing
+
 With a certain value of influence the player gets the possibility to get a profitsharing in a company and in mafia over a certain period of time. The length of the period has an effect on the high of profit out of the profitsharing. The high of profit can have a negative effect on the influence value for the related company / mafia.
 
-After the player has done some investments in companies and if the influence value in relation to another company exceeds a certain limit, the player can have access to the research progress of the company. The player have to invest a certain budget into the research progress of a company every quarter. The player will get research points if he gets access to a success in the research progress of a certain company. It is easier to get research successes in companies with a lower rank in a certain technology/software market, so they are cheaper. This research successes will generate research points for the own technology level, but less points than a company with a high market rank.
+## Research process
+
+After the player has done some investments in companies and if the influence value in relation to another company exceeds a certain limit, the player can have access to the research process of the company. The player have to invest a certain budget into the research process of a company every quarter. The player will get research points if he gets access to a success in the research process of a certain company. This research successes will generate research points for the own technology level. But the player will get more research points if the company has a higher rank in a certain market. 
+
+The ranking of companies to make the research process in relation to investments interesting should include an algorithm to change company ranks every quarter a little bit. It can look like a stock ticker with an overview about changes of ranks.
 
 The own technology level is splitted into the research types of certain technology/software companies:
 * Computer technics: Research knowledge for own computer technics
