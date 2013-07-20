@@ -13,7 +13,7 @@ The time progress concept of MCT should be mixed, real-time and round-based. The
 
 ## Investments
 
-The basic functions of the company at the game start are investments into other companies, because the player has a start budget, but his research experience is very limited. The company starts with TL1 for products which depends on limited player experiences only yet. The available possibilities of investments depends on the insider information about the market the player gets and his secret society contacts.
+The basic functions of the company at the game start are investments into other companies mainly, because the player has a start budget, but his research experience is very limited. So he can not produce many products or build large factories / offices. The company starts with TL1 for products which depends on limited student experiences and the mixed experiences of older SL members only. The available possibilities of investments depends on the insider information about the market the player gets at the start of the game and his secret society contacts.
 
 To increase the influence on other companies the player can invest in technology companies for computer, telephone, net infrastructure and satellite/space. The investments in software companies are possible too, which work for intelligence agencies, security solutions or analyse tools. The player can not invest in other companies of the mass control market. But at the start he is the only company for mass control products, this is going to be changed over time.
 
