@@ -136,10 +136,10 @@ If the player reaches a certain level of influence he can have access to a resea
 
 E.g. a decision text for a satellite company can include, "Should we make more satellites for radio broadcast?"
 
-The game does not contain takeover function for a company, because the focus is to control the research of another company only.
+The game does not contain a takeover function for a company, because the focus is to control the research of another company only.
 
 ## Decisions for advertisement and drug research
 
-The decisions depend on the influence too, but the decisions are related to on random research type in a company at the end of every quarter. The player can increase or decrease a certain research type with his decision with a probability depending on the influence.
+The decisions depend on the influence too, but the decisions are related to a random research type in a company at the end of every quarter. The player can increase or decrease a certain research type with the decision with a probability depending on the influence.
 
 ... to be continued ...
