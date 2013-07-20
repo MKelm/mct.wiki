@@ -16,9 +16,13 @@ The game should contain more story events for politics, mafia and "Shadow Lizard
 
 The technology story is related to technology levels for products of the player company.
 
-- Technology Level 1: The student uses his existing experiences in new age technology / software and with experiences by secret contacts of mafia and the advertisement industry. The level is based on technology developments of 1970-1984 mainly.
+- Technology Level 1: The student uses his existing experiences in new age technology / software and with experiences by secret contacts of mafia and the advertisement industry. The level is based on real existing developments of 1970-1984 mainly.
 
 ## Chapter 2, Silius, from 2084:
+
+The year 2084 begins with a history event about a planet discovery. The player can use his contacts / influence to get more information about the discovery. Such investments will create new history events. The second, secret history event, e.g. 1 year later, will continue the message, that a communication project has been started. More secret information will continue that a transfer ship to the planet is in production, and that the player and his team can join the passengers to move to Silius, if he uses further contacts / influence. 
+
+The game on Earth will have an end, if the player uses the transfer option to Silius. But he will get a more complex market on Silius, with a faster technology upgrade progress.
 
 ## Chapter 3, trade with other planets, from 2124:
 
