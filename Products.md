@@ -1,4 +1,6 @@
 This page should contain technology levels, their products, their purposes and effects.
+This page is part of the game concept.
+
 # Products
 
 ## TL 1
