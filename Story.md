@@ -8,4 +8,4 @@ The story begins in Europe with the first computer network EARN with the protoco
 
 ## Chapter 4, expansions to other planets, from 2456:
 
-## Chapter 5,  other time universe trade/expansions, from 2575:
+## Chapter 5, other time universe trade/expansions, from 2575:
