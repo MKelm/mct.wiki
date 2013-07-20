@@ -13,7 +13,7 @@ The time progress concept of MCT should be mixed, real-time and round-based. The
 
 ## Investments
 
-The basic functions of the company at the game start are investments into other companies mainly, because the player has a start budget, but his research experience is very limited. So he can not produce many products or build large factories / offices. The company starts with TL1 for products which depends on limited student experiences and the mixed experiences of older SL members only. The available possibilities of investments depends on the insider information about the market the player gets at the start of the game and his secret society contacts.
+The basic functions of the company at the game start are investments into other companies mainly, because the player has a start budget, but his research experience for mass control products is very limited. So he can not produce many products or build large factories / offices. The company starts with TL1 for products which depends on limited student experiences and the mixed experiences of older SL members only. The available possibilities of investments depends on the insider information about the existing technology/software markets the player gets at the start of the game and his secret society contacts.
 
 To increase the influence on other companies the player can invest in technology companies for computer, telephone, net infrastructure and satellite/space. The investments in software companies are possible too, which work for intelligence agencies, security solutions or analyse tools. The player can not invest in other companies of the mass control market. But at the start he is the only company for mass control products, this is going to be changed over time.
 
@@ -39,16 +39,57 @@ After the player has done some investments in companies and if the influence val
 
 To make the research process in relation to investments interesting, an algorithm should change company ranks every quarter a little bit. The player can get an overview like a stock ticker about changes of ranks.
 
-The own technology level is splitted into the research types of certain technology/software companies:
-* Computer technics: Research knowledge for own computer technics
-* Telephone technics: Research knowledge for own telephone technics
-* Net infrastructure technics: Research knowledge for own technics
-* Satellite/Space technics: Research knowledge for own technics
-* Software analysis: Research knowledge for own analysis software
-* Software security: Research knowledge for own crack software
-* Software secrecy agencies: Research knowledge for own surveillance software
+The own technology level is splitted into the research types of certain technology/software companies and the costs for research depends on the following ranking:
+* Satellite/Space: Research knowledge for own technology
+* Net infrastructure: Research knowledge for own technology
+* Computer: Research knowledge for own technology
+* Telephone: Research knowledge for own technology (cheapest technology)
+* Intelligence agencies software: Research knowledge for own surveillance software
+* Security software: Research knowledge for own crack software
+* Analysis software: Research knowledge for own analysis software (cheapest software research type)
 
-The sum of all research types will generate the whole points for the technology level of the own company, for own products.
+Software is cheaper than technology in general. The sum of all research types will generate the whole points for the technology level of the own company, for own products. The technology levels have an own story line to introduce new products with extended technologies/solutions, see story article.
+
+A new TL will stop the possibility to get more research points. The player has to reach a new level of influence first, to get research points again with the special research investment every quarter.
+
+## First politics extensions and laws
+
+The laws for mass control products are available through the introduction story mainly. But to use further technology levels the player needs more / new laws, e.g. to reduce human and privacy rights.
+
+The production of products which uses satellite/space level 1 technology needs a certain influence level in a special politics sector, e.g. space authorities access and a special law, to introduce private products with this technology. It depends on the politics story and can be accelerated by special donations in politics.
+
+Depending on the TL the space authorities access needs a special donation every quarter, to uphold the access.
+
+The production of products which uses TL1 from intelligence agency software needs a certain influence level in in a special politics sector, e.g. intelligence agency access and a special law related to this. It depends on the politics story and can be accelerated by special donations in politics. 
+
+Depending on the TL the intelligence agency access needs a special donation every quarter, to uphold the access.
+
+## Illegal research successes
+
+If the player has a certain level in security software and a certain level of mafia influence, he can use the mafia to make burglaries to set up root kits in other companies for spying. The needed level of security software and mafia influence increases if you want to set up more root kits. And a root kit will be deleted after some quartals if the related company makes a security update.
+
+This type of research does not need investments into other companies, but you will get a random research type and you will get a fixed amount of research points depending on your current product TL. The costs for a root kit are as high as the average investment costs in research fields of companies + 10%.
+
+These operations have a high risk as usual for mafia operations.
+
+## Advertisement investments
+
+The game contains another market for investments, it contains advertisement companies. The contacts to this market are limited to funding companies, which will have an effect on three fields:
+- Manipulation
+- Visual
+- Acoustic (cheapest research field)
+
+Each company will have a mixed share of fields and the whole costs for research successes will depend on this mixed shares. The funding companies do not have ranks, but the shares of research fields differs. It works like in technology/software companies, if the player reaches a certain level of influence in a certain funding company he can have access to research successes with a special investment every quarter and so on. A algorithm should change the shares of research fields every quarter a little bit, and the player should get information about these changes.
+
+## Drug investments
+
+It works like the investments in advertisement funding companies, you can invest in different drug laboratories with different shares of research fields:
+- Mood variations
+- Hallucinations
+- Acoustic hallucinations
+- Though changes 
+
+The laboratories market works like the market for advertisement funding companies.
 
 ## Chapter 2, from 2084, Silius
 
