@@ -79,15 +79,15 @@ The game contains another market for investments, it contains advertisement comp
 - Visual
 - Acoustic (cheapest research field)
 
-Each company will have a mixed share of fields and the whole costs for research successes will depend on this mixed shares. The funding companies do not have ranks, but the shares of research fields differs. It works like in technology/software companies, if the player reaches a certain level of influence in a certain funding company he can have access to research successes with a special investment every quarter and so on. A algorithm should change the shares of research fields every quarter a little bit, and the player should get information about these changes.
+Each company will have a mixed share of fields and the whole costs for research successes will depend on this mixed shares. The funding companies do not have ranks, but the shares of research fields differs. It works like in technology/software companies, if the player reaches a certain level of influence in a certain funding company he can have access to research successes with a special investment every quarter and so on. An algorithm should change the shares of research fields every quarter a little bit, and the player should get information about these changes.
 
 ## Drug investments
 
 It works like the investments in advertisement funding companies, you can invest in different drug laboratories with different shares of research fields:
-- Mood variations
-- Hallucinations
-- Acoustic hallucinations
 - Though changes 
+- Acoustic hallucinations
+- Hallucinations
+- Mood variations (cheapest research field)
 
 The laboratories market works like the market for advertisement funding companies.
 
