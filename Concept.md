@@ -31,7 +31,7 @@ If the player has no money left the game will end, in every case. The SL secret 
 
 ## Profitsharing
 
-With a certain value of influence the player gets the possibility to get a profitsharing in a company and in mafia over a certain period of time. The length of the period has an effect on the high of profit out of the profitsharing. The high of profit can have a negative effect on the influence value for the related company / mafia.
+With a certain value of influence the player gets the possibility to get a profitsharing in a company and in mafia over a certain period of time. The length of the period has an effect on the high of profit out of the profitsharing. The high of profit can have a negative effect on the influence value for the related company / mafia. The calculation for the risk to decrease influence should depend on a probability.
 
 ## Research process
 
