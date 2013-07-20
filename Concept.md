@@ -5,18 +5,29 @@
 ## Introduction
 The game should offer a tycoon like game which simulates the build process of a mass control system with a company. The company should gain influence on other companies to get new knowledge, to gain influence on politics to make new products possible and to gain influence on mafia to get secret information and knowledge. The game should contain different types of influence on companies, mafia and politics. It should make technology, software products for (mass) control with relations to drugs and advertisements and with existing/future knowledge possible. The game should start in 1984 in america and should take 1000 years until the year 2984. It should make company extension possible, from earth to wide areas of the universe. The game should contain chapters with a story for the earth, other planets and so on, mainly fictive.
 
-The time progress concept of MCT should be mixed, real-time and round-based. The main progress is a quarter round, because the amount of calculations of the market can exceed it's complexity quickly while the game process. So this solutions has fewer limitations in complexity than a real-time process. Especially in the later game process with planet expansions, different mixed markets and a lot of research / product combinations. The round-based concept should include a real-time progress. So the maximal play time of a quarter can be limited to a value in minutes, e.g. three minutes for three months. That results in 4000 rounds and a maximal play time of 200 hours per game. A round-based solution as base is quite realistic because the company can get data about other companies and other institutions at the end of every quarter. But the calculations e.g. of internal developement of products or new buildings should be in real-time, because these calculations does not depend on external ressources directly.
+The time progress concept of MCT should be mixed, real-time and round-based. The main progress is a quarter round, because the amount of calculations of the market can exceed it's complexity quickly while the game process. So this solutions has fewer limitations in complexity for the market process than a real-time process. Especially in the later game process with planet expansions, different mixed markets and extended research / product options. The round-based concept should include a real-time progress for internal company development. So the real-time mode of a quarter can be limited to e.g. three minutes for the three months. That results in 4000 rounds and a maximal play time of 200 hours per game. A round-based solution as base is quite realistic because the company can get data about other companies and other institutions at the beginning of every quarter. But the calculations of the internal development of products or new buildings should be in real-time, because these calculations does not depend on external resources directly.
 
-## Chapter 1, from 1984, earth
-The game begins with a fictive company for mass control products. The start capital allows to invest in other companies mainly.
+## Investments
 
-Such as technology companies for new computer technics, telephone technics, net infrastructure technics and satellite/space technics. Insider information says at the beginning, that these fields are lucrative fields to develope techniques, which could be used for control products in the future. The investements in software companies are possible too, which work for intelligence agencies, security solutions or analyse tools.
+The basic functions of the company at the game start are investments into other companies, because the player has a start budget, but his research experience is very limited. The company starts with TL1 for products which depends on limited player experiences only yet. The available possibilities of investments depends on the insider information about the market the player gets and his secret society contacts.
 
-The player has limited possibilites to interact with politics and mafia. The influence on politics is limited to donations to support laws for positive technology developement or positive developements for secrecy to make software more lucrative. The influence in the whole politics increases with more donations and unlocks more functions later. The player can invest into mafia too, to support the illegal trade of drugs and weapons. Certainly the player risks to get caught by the police, which can have a negative effect for the company image and the player has to pay a bribe or has to go into prison. If the player has no money left and/or has to go into prison the game is over. The influence in mafia increases with more and more investments for it, which can unlock more functions later too.
+To increase the influence on other companies the player can invest in technology companies for computer, telephone, net infrastructure and satellite/space. The investments in software companies are possible too, which work for intelligence agencies, security solutions or analyse tools. The player can not invest in other companies of the mass control market. But at the start he is the only company for mass control products, this is going to be changed over time.
 
-With a certain value of influence the player gets the possibility to get a profitsharing in a company and in mafia over a certain period of time. The length of the period has an effect on the high of profit out of the profitsharing. The high of profit can have a negative effect on the influence value for the related company / mafia. If the player get caught by police on a mafia operation all influence values will decrease with the same amount, because the whole company image gets a damage.
+The player has limited possibilities to interact with politics and mafia at the start. If the player has a profit in a quarter the SL secret society will get a share of it.
 
-After the player have done some investments in companies and if the influence value in relation to another company exceeds a certain limit, the possibility to change the investements into share packages from the related company gets available. The packages offer special rights in companies. The cheapes packages are research packages to increase the own knowledge about research topics. These packages depends on the company type and which projects the company has done so far:
+The influence on politics can be increased by donations. The player can support different law developments by donations and a higher influence can unlock more functions later. Specific (new) laws can have positive effects on the technology and software development process.
+
+The influence on mafia can be increased by secret investments using contacts in the SL secret society. This investments will support illegal trade of drugs and weapons and can have a positive effect on the drug / weapon development process. 
+
+Certainly the player risks to get caught by the police through this. This can have a negative effect for the company image respectively on the whole influence values of the company and the player has to pay a bribe. 
+
+If the player has no money left the game will end, in every case. The SL secret society is not going to support a member who failed any longer and will start a contract killing, to remove the player and all his experience about the secret society.
+
+With a certain value of influence the player gets the possibility to get a profitsharing in a company and in mafia over a certain period of time. The length of the period has an effect on the high of profit out of the profitsharing. The high of profit can have a negative effect on the influence value for the related company / mafia.
+
+After the player has done some investments in companies and if the influence value in relation to another company exceeds a certain limit, the player can have access to the research progress of the company. The player have to invest a certain budget into the research progress of a company every quarter. The player will get research points if he gets access to a success in the research progress of a certain company. It is easier to get research successes in companies with a lower rank in a certain technology/software market, so they are cheaper. This research successes will generate research points for the own technology level, but less points than a company with a high market rank.
+
+The own technology level is splitted into the research types of certain technology/software companies:
 * Computer technics: Research knowledge for own computer technics
 * Telephone technics: Research knowledge for own telephone technics
 * Net infrastructure technics: Research knowledge for own technics
@@ -25,7 +36,7 @@ After the player have done some investments in companies and if the influence va
 * Software security: Research knowledge for own crack software
 * Software secrecy agencies: Research knowledge for own surveillance software
 
-… more needs to be translated
+The sum of all research types will generate the whole points for the technology level of the own company, for own products.
 
 ## Chapter 2, from 2084, Silius
 
