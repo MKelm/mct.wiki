@@ -33,7 +33,7 @@ If the player has no money left the game will end, in every case. The SL secret 
 
 With a certain value of influence the player gets the possibility to get a profitsharing in a company and in mafia over a certain period of time. The length of the period has an effect on the high of profit out of the profitsharing. The high of profit can have a negative effect on the influence value for the related company / mafia. The calculation for the risk to decrease influence should depend on a probability.
 
-## Research process
+## Technology / Software research process
 
 After the player has done some investments in companies and if the influence value in relation to another company exceeds a certain limit, the player can have access to the research process of the company. The player have to invest a certain budget into the research process of a company every quarter. The player will get research points if he gets access to a success in the research process of a certain company. This research successes will generate research points for the own technology level. But the player will get more research points if the company has a higher rank in a certain market. 
 
@@ -52,7 +52,7 @@ Software is cheaper than technology in general. The sum of all research types wi
 
 A new TL will stop the possibility to get more research points. The player has to reach a new level of influence first, to get research points again with the special research investment every quarter.
 
-## First politics extensions and laws
+## First politics extensions and laws for research / technology level
 
 The laws for mass control products are available through the introduction story mainly. But to use further technology levels the player needs more / new laws, e.g. to reduce human and privacy rights.
 
@@ -64,7 +64,7 @@ The production of products which uses TL1 from intelligence agency software need
 
 Depending on the TL the intelligence agency access needs a special donation every quarter, to uphold the access.
 
-## Illegal research successes
+## Illegal research
 
 If the player has a certain level in security software and a certain level of mafia influence, he can use the mafia to make burglaries to set up root kits in other companies for spying. The needed level of security software and mafia influence increases if you want to set up more root kits. And a root kit will be deleted after some quartals if the related company makes a security update.
 
@@ -72,7 +72,7 @@ This type of research does not need investments into other companies, but you wi
 
 These operations have a high risk as usual for mafia operations.
 
-## Advertisement investments
+## Advertisement investments and research
 
 The game contains another market for investments, it contains advertisement companies. The contacts to this market are limited to funding companies, which will have an effect on three fields:
 - Manipulation
@@ -81,7 +81,7 @@ The game contains another market for investments, it contains advertisement comp
 
 Each company will have a mixed share of fields and the whole costs for research successes will depend on this mixed shares. The funding companies do not have ranks, but the shares of research fields differs. It works like in technology/software companies, if the player reaches a certain level of influence in a certain funding company he can have access to research successes with a special investment every quarter and so on. An algorithm should change the shares of research fields every quarter a little bit, and the player should get information about these changes.
 
-## Drug investments
+## Drug investments and research
 
 It works like the investments in advertisement funding companies, you can invest in different drug laboratories with different shares of research fields:
 - Though changes 
