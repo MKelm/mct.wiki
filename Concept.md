@@ -17,7 +17,7 @@ To increase the influence on other companies the player can invest in technology
 
 ## Mafia / Politics interactions
 
-The player has limited possibilities to interact with politics and mafia at the start. Successfull politics / mafia operations needs the contacts from the SL secret society. But the game does not work without the SL secret society connection and if the player has a profit in a quarter the SL secret society will get a share of it to support the benefits of the secret connection.
+The player has limited possibilities to interact with politics and mafia at the start. Successfull politics / mafia operations need the contacts from the SL secret society. But the game does not work without the SL secret society connection and if the player has a profit in a quarter the SL secret society will get a share of it to support the benefits of the secret connection.
 
 The influence on politics can be increased by donations. The player can support different law developments by donations and a higher influence can unlock more functions later. Specific (new) laws can have positive effects on the technology and software development process.
 
