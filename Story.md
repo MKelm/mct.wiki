@@ -8,7 +8,7 @@ The player has important contacts to politics and mafia, because he is a member 
 
 The "Shadow Lizards" have a special ability, they can transform their own experiences and experiences of other human souls into a new human soul. That process increases the intelligence and the knowledge of each Shadow Lizard. The player is a new mixture of existing experiences of different old members of the secret society, but he has no own experiences yet. But he has high marks and rewards because the experiences of other members. His lifetime is relatively unlimited, because a new human who inherits all experiences of another member replaces the predecessor, but they can not clone a human yet. 
 
-The story of the "Shadow Lizards" continues, they will get access to a DNA clone technique for humans in the year of 2024. The game will simulate the first full clone with soul experience transfer of the player in the year 2048 when he is 84 years old and his clone 24.
+The story of the "Shadow Lizards" continues, they will get access to a DNA clone technique for humans in the year of 2024. The game will simulate the first full clone with soul experience transfer of the player in the year 2048 when he is 84 years old and his clone 24. This new technique allows to use the same human with increasing experience while the whole play time.
 
 The game should contain more story events for politics, mafia and "Shadow Lizards" too.
 
