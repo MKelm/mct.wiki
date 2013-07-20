@@ -116,4 +116,31 @@ A better equipment reduces the costs for employees slightly, because less employ
 
 Technology products can be combined with drugs too, e.g. for implantation with a special impact. And software can be combined with advertisement elements/functions too, e.g. to get a special type of manipulation. Of course combined technology / software products using drugs and advertisements are the most efficient control products.
 
+## Product purpose and effects
+
+Depending on the product it can have one or more purposes and related effects:
+- Tracking (+ politics influence = more control for politics, + software markets influence = makes more tracking software possible)
+- Basic package (+ technology markets influence = makes more technology extensions possible)
+- Advertisement (+ advertisement market influence = makes more advertisement projects possible)
+- Drug use (+ mafia / drug market influence = users get addicted to drugs and want to use more drug types)
+and maybe more ...
+
+The high of positive effects depends on the own company market share and the product share in the own company.
+
+Drugs use can have more effects:
+- Increases the popularity of a product over a time, because people get addicted and want that their friends use it too
+- Risk, can decrease the product popularity after a time, if the product gets the probability of side effects
+
+## Research decisions in other companies
+
+If the player reaches a certain level of influence he can have access to a research decision of a company at the end of every quarter. A higher influence has a more positive effect on the decision of all decision makers in a company overall. The decisions can have a positive or negative effect on the ranking value of a company. The decision type is random and uses a set of predefined decision texts.
+
+E.g. a decision text for a satellite company can include, "Should we make more satellites for radio broadcast?"
+
+The game does not contain takeover function for a company, because the focus is to control the research of another company only.
+
+## Decisions for advertisement and drug research
+
+The decisions depend on the influence too, but the decisions are related to on random research type in a company at the end of every quarter. The player can increase or decrease a certain research type with his decision with a probability depending on the influence.
+
 ... to be continued ...
