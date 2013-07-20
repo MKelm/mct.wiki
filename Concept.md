@@ -112,7 +112,7 @@ The size of a factory or office will increase the product output but will increa
 - Money for equipment -> Speed, Quality
 - Money for transport / distribution -> Sales, earnings
 
-A better equipment reduces the costs for employees slightly, because less employees are needed. The money for transport / distribution is generally important to generate earnings. The needed money for this depends on the production speed overall and a better quality will generate higher earnings.
+A better equipment reduces the costs for employees slightly, because less employees are needed if the building has more modern machines. The money for transport / distribution is generally important to generate earnings. The needed money for this depends on the production speed overall and a better quality will generate higher earnings.
 
 Technology products can be combined with drugs too, e.g. for implantation with a special impact. And software can be combined with advertisement elements/functions too, e.g. to get a special type of manipulation. Of course combined technology / software products using drugs and advertisements are the most efficient control products.
 
