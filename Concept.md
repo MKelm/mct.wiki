@@ -95,7 +95,9 @@ It works like the investments in advertisement funding companies, you can invest
 - Hallucinations
 - Mood variations (cheapest research field)
 
-The laboratories market works like the market for advertisement funding companies. Of course the illegal research is not available, because the mafia do not want to install root kits in their own business.
+The laboratories market works like the market for advertisement funding companies. Of course the illegal research is not available, because the mafia do not want to install root kits in their own business and the drug research is illegal mostly. 
+
+Of course the illegal drug research has a risk, but you can reduce this risk with special donations for a politics field, e.g. drug informing.
 
 An example for the amount of drug laboratories can be 50. 
 
