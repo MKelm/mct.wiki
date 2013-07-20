@@ -97,8 +97,23 @@ It works like the investments in advertisement funding companies, you can invest
 
 The laboratories market works like the market for advertisement funding companies. Of course the illegal research is not available, because the mafia do not want to install root kits in their own business and the drug research is illegal mostly. 
 
-Of course the illegal drug research has a risk, but you can reduce this risk with special donations for a politics field, e.g. drug informing.
-
 An example for the amount of drug laboratories can be 50. 
+
+## Further politics extensions and laws for drug research
+
+Of course the illegal drug research has a risk, but you can reduce this risk with special donations for a politics field, e.g. drug informing. And with a certain level of influence in this field maybe you can make laws for a certain product TL with drug research possible.
+
+## Product production
+
+If the player has a certain TL he can select a available product to build a factory for technology products or an office for software products, or both for more advanced products using technology and software. 
+
+The size of a factory or office will increase the product output but will increase a fixed amount of costs for maintenance too. Both buildings have cost sliders for:
+- Money for employees -> Speed, Quality
+- Money for equipment -> Speed, Quality
+- Money for transport / distribution -> Sales, earnings
+
+A better equipment reduces the costs for employees slightly, because less employees are needed. The money for transport / distribution is generally important to generate earnings. The needed money for this depends on the production speed overall and a better quality will generate higher earnings.
+
+Technology products can be combined with drugs too, e.g. for implantation with a special impact. And software can be combined with advertisement elements/functions too, e.g. to get a special type of manipulation. Of course combined technology / software products using drugs and advertisements are the most efficient control products.
 
 ... to be continued ...
