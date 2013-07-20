@@ -1,8 +1,22 @@
 ## Chapter 1, Earth, from 1984:
 
-The story begins in Europe with the first computer network EARN with the protocol UUCP and an email link to the USA released in 1984 (real event). The game sets all introduction events to a fictive date, the 1st January of 1984. The player is a german student which has one of the first European email accounts because he is participating an academic research project at his university. He it well known for high marks in some important topics about new age technologies and psychology and some rewards of academic contests. He gets an email from an US diplomat with information of the US intelligence agency containing information about some important research fields for future mass control technology and that this market would be very important in the future. The student decides to start with a new company to make research in the mass control technology using the information of the US diplomat / intelligence agency.
+### Player
 
-The player has important contacts to politics and mafia, because he is a member of a secret society called the "Shadow Lizards". Some contacts and secret proceedings of the "Shadow Lizards" leaders made it possible, that the player gets the insider information. The "Shadow Lizards" have another ability, they can transform their own experiences and experiences of other human souls into a new human soul. That process increases the intelligence and the knowledge of each Shadow Lizard. The player is a new mixture of existing experiences of different old members of the secret society, but he has no own experiences yet. But he has high marks and rewards because the experiences of other members. His lifetime is unlimited, because a new human who inherit all experiences of another member replaces the predecessor. The new human can have the name of the predecessor.
+The story begins in Europe with the first computer network EARN with the protocol UUCP and an email link to the USA released in 1984 (real event). The game sets all introduction events to a fictive date, the 1st January of 1984. The player is a german student, 24 years old, which has one of the first European email accounts because he is participating an academic research project at his university. He it well known for high marks in some important topics about new age technologies / software and psychology and has some rewards of academic contests. He gets an email from an US diplomat with information of the US intelligence agency containing information about some important research fields for future mass control technology and that this market would be very important in the future. The student decides to start with a new company to make research in the mass control technology using the information of the US diplomat / intelligence agency.
+
+The player has important contacts to politics and mafia, because he is a member of a secret society called the "Shadow Lizards". Some contacts and secret proceedings of the "Shadow Lizards" leaders made it possible, that the player gets the insider information. And he will get a good start budged for his own company from the secret society, but the secret society wants a profitsharing. 
+
+The "Shadow Lizards" have a special ability, they can transform their own experiences and experiences of other human souls into a new human soul. That process increases the intelligence and the knowledge of each Shadow Lizard. The player is a new mixture of existing experiences of different old members of the secret society, but he has no own experiences yet. But he has high marks and rewards because the experiences of other members. His lifetime is relatively unlimited, because a new human who inherits all experiences of another member replaces the predecessor, but they can not clone a human yet. 
+
+The story of the "Shadow Lizards" continues, they will get access to a DNA clone technique for humans in the year of 2024. The game will simulate the first full clone with soul experience transfer of the player in the year 2048 when he is 84 years old and his clone 24.
+
+The game should contain more story events for politics, mafia and "Shadow Lizards" too.
+
+### Technology
+
+The technology story is related to technology levels for products of the player company.
+
+- Technology Level 1: The student uses his existing experiences in new age technology / software and with experiences by secret contacts of mafia and the advertisement industry. The level is based on technology developments of 1970-1984 mainly.
 
 ## Chapter 2, Silius, from 2084:
 
