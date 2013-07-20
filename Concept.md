@@ -23,7 +23,7 @@ The player has limited possibilities to interact with politics and mafia at the 
 
 The influence on politics can be increased by donations. The player can support different law developments by donations and a higher influence can unlock more functions later. Specific (new) laws can have positive effects on the technology and software development process.
 
-The influence on mafia can be increased by secret investments using contacts in the SL secret society. This investments will support illegal trade of drugs and weapons and can have a positive effect on the drug / weapon development process. 
+The influence on mafia can be increased by secret investments using contacts in the SL secret society. These investments will support illegal trade of drugs and weapons and can have a positive effect on the drug / weapon development process. 
 
 Certainly the player risks to get caught by the police through this. This can have a negative effect for the company image respectively on the whole influence values of the company and the player has to pay a bribe. 
 
