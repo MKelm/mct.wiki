@@ -11,7 +11,7 @@ This page contains a list of planets. It is a concept content.
 - Kopendu
 - Orgina
 
-(1) Anuka/Earth is not a planet with one civilization, if you know some secret information earth contains some alien civilizations on another level, but the game needs an easy start :)
+(1) Anuka/Earth is not a planet with one civilization, if you know some secret information earth contains some alien civilizations on another level, but the game needs an easy start, maybe the story can contain an extended earth in the later game process :)
 
 ## Planets with two civilizations
 
