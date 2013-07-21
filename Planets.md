@@ -2,7 +2,7 @@ This page contains a list of planets. It is a concept content.
 
 ## Planets with one civilization
 
-- Anuka (Earth)
+- Anuka (Earth) (1)
 - Almera
 - Nasatan
 - Omeru
@@ -10,6 +10,8 @@ This page contains a list of planets. It is a concept content.
 - Torena
 - Kopendu
 - Orgina
+
+(1) Anuka/Earth is not a planet with one civilization, if you know some secret information earth contains some alien civilizations, but the game needs an easy start :)
 
 ## Planets with two civilizations
 
