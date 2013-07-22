@@ -4,7 +4,11 @@ The story page contains different story processes:
 - for politics and mafia on earth an other planets 
 - for technology levels.
 
-Note: A story process can depend on time, location and/or technology level. A story event can be fixed or can have a random time while a time period. Read the products article to get more information about technology levels -> https://github.com/MKelm/mct/wiki/Products
+Further notes:
+- a story process can depend on time, location and/or technology level
+- a story event can be fixed or can have a random time while a time period
+- read the [products article](https://github.com/MKelm/mct/wiki/Products) to get more information about technology levels
+- read the [planets article](https://github.com/MKelm/mct/wiki/Planets) to get more information about story locations
 
 ## Chapter 1, Earth, from 1984:
 
