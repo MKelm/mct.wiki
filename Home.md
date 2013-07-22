@@ -16,5 +16,5 @@ The main projects allows collaborators, you can be a collaborator if you have a 
 It needs a lot of work to be done to generate a game with such a large future scope, so helping hands are always good to have here. A higher amount of contributors increases the game quality too. Or the playtime limit can be reduced as far as needed to make the game not to boring at the end, if the extension ideas go out.
 
 Please read the following articles too:
-- Story -> https://github.com/MKelm/mct/wiki/Concept
-- Concept -> https://github.com/MKelm/mct/wiki/Story
+- [Story](https://github.com/MKelm/mct/wiki/Story)
+- [Concept](https://github.com/MKelm/mct/wiki/Concept)
