@@ -8,13 +8,9 @@ Notes:
 - Read the [products article](https://github.com/MKelm/mct/wiki/Products) for more information about technology levels, products and purposes.
 
 ## Introduction
-The game should offer a tycoon like game which simulates the build process of a mass control system with a company. The company should gain influence on other companies to get new knowledge, to gain influence on politics to make new products possible and to gain influence on mafia to get secret information and knowledge. 
+The game should offer a tycoon like game which simulates the build process of a mass control system with a company. The company should gain influence on other companies to get new knowledge, to gain influence on politics to make new products possible and to gain influence on mafia to get secret information and knowledge. The game should contain different types of influence on companies, mafia and politics. It should make technology, software products for (mass) control with relations to drugs and advertisements and with existing/future knowledge possible. 
 
-The game should contain different types of influence on companies, mafia and politics. It should make technology, software products for (mass) control with relations to drugs and advertisements and with existing/future knowledge possible. 
-
-The game should start in 1984 with a fictive company and should take 1000 years until the year 2984. It should make company extension possible, from earth to wide areas of the universe. The game should contain chapters with a story for the earth, other planets and so on, mainly fictive.
-
-The game contains a fictive story but should have relations to real information. The game is not a game with a good guy, but the approach of the game is to educate the player about bad consequences of mass control by humans and aliens.
+The game should start in 1984 with a fictive company and should take 1000 years until the year 2984. It should make company extension possible, from earth to wide areas of the universe. The game should contain chapters with a story for the earth, other planets and so on, mainly fictive. The game contains a fictive story but should have relations to real information. The game is not a game with a good guy, but the approach of the game is to educate the player about bad consequences of mass control by humans and aliens.
 
 ## Time progress
 
