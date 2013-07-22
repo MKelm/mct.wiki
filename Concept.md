@@ -4,6 +4,7 @@
 
 Notes: 
 - Please read the [story article](https://github.com/MKelm/mct/wiki/Story) first, because the concept depends on story information.
+- Read the [planets article](https://github.com/MKelm/mct/wiki/Planets) for more information about available locations
 - Read the [products article](https://github.com/MKelm/mct/wiki/Products) for more information about technology levels, products and purposes.
 
 ## Introduction
