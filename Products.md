@@ -1,5 +1,5 @@
-This page should contain technology levels, their products, their purposes and effects.
-This page is part of the game concept.
+This page should contain technology levels, their products, their purposes and effects.  
+This page is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept).
 
 # Products
 
