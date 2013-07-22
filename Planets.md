@@ -1,5 +1,5 @@
 This page contains a list of planets.  
-It is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept).
+It is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept) and describes locations for the [story article](https://github.com/MKelm/mct/wiki/Story).
 
 ## Planets with one civilization
 
