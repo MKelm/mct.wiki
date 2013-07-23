@@ -1,3 +1,5 @@
+Note: Please read the notes for [license usage](https://github.com/MKelm/mct/wiki/License) in the wiki and for further MCT files.
+
 This wiki is about the game „Mass Control Tycoon“. The game should use node-webkit, which uses web technologies, because the project maintainer MKelm has a web developer background. It is more an application engine/framework, but a tycoon game should not be too complex for that with the right concept.
 
 You can find a short overview about the game idea here:
