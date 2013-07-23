@@ -159,6 +159,10 @@ The stability can decrease by:
 Functions to reduce the probability of instability:
 - Investments in politics can reduce instability
 
+## Expansions to other planets
+
+... needs translations from the initial concept ...
+
 ## More power for the player by using SL in relation to company TL
 
 After the player reaches a certain TL for products, SL can increase the power in relation to politics and mafia. More influence in politics / mafia can improve the conditions on the market, but more features in politics / mafia depend on the power of SL connections mainly.
