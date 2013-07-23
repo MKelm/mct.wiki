@@ -1,7 +1,7 @@
 The node-webkit engine has a special [license](https://github.com/MKelm/mct/blob/master/bin/LICENSE) which is located in the bin folder.
 
 All MCT game files should contain a copyright header with a license statement for [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE).  
-External libraries used by MCT can have another license, but they have to be compatible with the GPLv3. Have a look into the library files for that. Some gfx folders might contain a Creative Commons [license](https://github.com/MKelm/mct/blob/master/lib/gfx/web/LICENSE), e.g. the web folder, to make the distribution of some images easier.
+External libraries used by MCT can have another license, but they have to be compatible with the GPLv3. Have a look into the library files for that. Some gfx folders might contain a Creative Commons [license](https://github.com/MKelm/mct/blob/master/lib/gfx/web/LICENSE), e.g. the web folder, to make the distribution of some images easier. But the CC 3.0 license is limited in it's compability in relation to functional game content, the web folder is a good example for a non-functional game content, because it is not used by any function in the game.
 
 Wiki articles are files in the MCT wiki git repository. The wiki files / articles are licensed under the [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE) like the MCT game files.
 
