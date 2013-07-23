@@ -5,7 +5,8 @@
 Notes: 
 - Please read the [story article](https://github.com/MKelm/mct/wiki/Story) first, because the concept depends on story information.
 - Read the [planets article](https://github.com/MKelm/mct/wiki/Planets) for more information about available locations
-- Read the [products article](https://github.com/MKelm/mct/wiki/Products) for more information about technology levels, products and purposes.
+- Read the [technology article](https://github.com/MKelm/mct/wiki/Technology) for more information about technology development and technology levels
+- Read the [products article](https://github.com/MKelm/mct/wiki/Products) for more information about products and purposes.
 
 ## Introduction
 The game should offer a tycoon like game which simulates the build process of a mass control system with a company. The company should gain influence on other companies to get new knowledge, to gain influence on politics to make new products possible and to gain influence on mafia to get secret information and knowledge. The game should contain different types of influence on companies, mafia and politics. It should make technology, software products for (mass) control with relations to drugs and advertisements and with existing/future knowledge possible. 
