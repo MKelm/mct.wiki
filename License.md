@@ -1,6 +1,6 @@
 The node-webkit engine has a special [license](https://github.com/MKelm/mct/blob/master/bin/LICENSE) which is located in the bin folder.
 
-All MCT game files should contain a copyright header with a license statement for GPLv3.
+All MCT game files should contain a copyright header with a license statement for [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE).
 External libraries used by MCT can have another license, have a look into the library files for that.
 Some gfx folders might contain a Creative Commons license, e.g. the web folder, to make the distribution of some images easier.
 
