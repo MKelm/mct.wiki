@@ -1,1 +1,3 @@
-The wiki is licensed under the [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE) like the MCT game files.
+Wiki articles are files in the MCT wiki git repository. These files are licensed under the [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE) like the MCT game files. So all articles are licensed under the GPLv3.
+
+Note: You can add own graphic/image files in lib/gfx/wiki if you have a fork of the MCT repository to link them in the wiki. These files are licensed under the GPLv3 too. Please send a pull request to make wiki links to wiki images in the main MCT repository possible.
