@@ -1,4 +1,4 @@
-This is an article of the technology process in MCT. It is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept).
+This is an article about the technology process in MCT. It is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept).
 
 The development of technology is splitted into technology levels. Each research field can have it's own progress of TL development. But new products needs the same TL for each research fields they depend on. At the start the player can produce easy products of one research field with TL1, but if he want to use more advanced products of a higher TL which use combinations of research fields, he have to increase the research points in all related research fields first to get the required TL overall.
 
