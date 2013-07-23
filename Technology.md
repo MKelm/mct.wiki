@@ -2,7 +2,7 @@ This is an article about the technology process in MCT. It is part of the [game 
 
 The development of technology is splitted into technology levels. Each research field can have it's own progress of TL development. But new products needs the same TL for each research fields they depend on. At the start the player can produce easy products of one research field with TL1, but if he want to use more advanced products of a higher TL which use combinations of research fields, he have to increase the research points in all related research fields first to get the required TL overall.
 
-The process of technology development is related to research with hardware, software, advertisements and drugs. The possibilities to handle the technology development are related to the features of research and company investments of the main game concept. Technology companies have a TL depending on the race of the company owner. Companies of the mass control market have TLs in different technology fields depending on their collected research points by technology companies.
+The process of technology development is related to research with hardware, software, advertisements and drugs. The possibilities to handle the technology development are related to the features of research and company investments of the main game concept. To remind our self, technology companies have a TL depending on the race of the company owner, companies of the mass control market have TLs in different technology fields depending on their collected research points by technology companies.
 
 ## Technology on earth
 
