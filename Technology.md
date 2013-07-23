@@ -2,7 +2,7 @@ This is an article of the technology process in MCT. It is part of the [game con
 
 The development of technology is splitted into technology levels. Each research field can have it's own progress of TL development. But new products needs the same TL for each research fields they depend on. At the start the player can produce easy products of one research field with TL1, but if he want to use more advanced products of a higher TL which use combinations of research fields, he have to increase the research points in all related research fields first to get the required TL overall.
 
-The process of technology development is related to research with hardware, software, advertisements and drugs. The possibilities to handle the technology development are related to the features of research and company investments of the main game concept.
+The process of technology development is related to research with hardware, software, advertisements and drugs. The possibilities to handle the technology development are related to the features of research and company investments of the main game concept. Technology companies have a TL depending on the race of the company owner. Companies of the mass control market have TLs in different technology fields depending on their collected research points by technology companies.
 
 ## Technology on earth
 
@@ -22,7 +22,7 @@ To realize that, the whole market development must be depend on the research pro
 
 Higher TLs of technology companies, who make higher product TLs in the own company possible increases the consequences of swapping company ranks in the related technology marked. The player has to do more work on changing investments in technology companies with a higher rank if a technology company loses a rank.
 
-The product TL development might be easy with products using one research field only, but if a product needs more than one higher technology TL, it needs more work to keep the TL development synchronously with big differences by swapping ranks in different technologies. Products which needs differen TLs in research fields are TBD because they might increase the game complexity too much.
+The product TL development might be easy with products using one research field only, but if a product needs more than one higher technology TL, it needs more work to keep the TL development synchronously with big differences by swapping ranks in different technologies. Products which needs different TLs in research fields are TBD because they might increase the game complexity too much.
 
 ## Technology on other planets with more races
 
