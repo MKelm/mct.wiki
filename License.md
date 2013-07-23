@@ -1,0 +1,1 @@
+The wiki is licensed under the [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE) like the MCT game files.
