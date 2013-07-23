@@ -15,8 +15,11 @@ The earth should contain round about ten TLs:
 - 6th: Digital revolution / Deep package inspection
 - 7-9: More upgrades/improvements for digital technology / Wifi with upgrades
 - 10: First brain modulation and brain software
+In relation to the earth story, the TLs need a scale of ~100 years. 
 
-In relation of the earth story, the TLs need a scale of ~100 years. A mathematical function can calculate the development of research points / the speed of the research process in relation to other developments. The first TLs should need less new research points than higher TLs.
+### Notes for calculations of the technology development
+
+A mathematical function can calculate the development of research points / the speed of the research process in relation to other developments. The first TLs should need less new research points than higher TLs.
 
 To realize that, the whole market development must be depend on the research process. Higher TLs slow down the research process of all companies, because they need more research points to get the next TL. This needs more investments in research by other technology companies to keep the research speed of the own company. To get more money for that, the player has to produce / sell more and more products with a higher TL. 
 
