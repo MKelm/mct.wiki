@@ -1,6 +1,10 @@
 This article is about the user interface of the game. It uses HTML, CSS with transparent PNG images.
 
-## Planet map view
+## Start screen
+
+...
+
+## Planet map screen
 
 The planet map works like a Google Map. The planets are on a layer which is move-able by using the mouse or control buttons with four directions. The map contains a grid for planets and planets can have connection lines in two different colors. The color depends on the connection type, expansion or trade connection. The zoom level of the map can be changed in round about 5-10 steps. A click on a planet opens a planet menu, another item in the menu can open a full planet detail view which replaces the planet map.
 
