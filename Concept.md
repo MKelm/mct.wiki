@@ -154,7 +154,7 @@ The though control features should have an impact on companies of different rese
 
 The amount of market share is the probability of a successfully though control operation. But if an operation fails, it will create violance and revolutions. This can decrease the influence values of the mass control market respectively your own influence values and can make operations of politics and mafia less successfull. A phase of violance and revolutions needs more investements into politics and mafia warfare to terminate it. The decreased influence will not increase while such a phase is in progress, but the values will get to the normal level after such a phase has been terminated.
 
-## More power for the player by using SL in relation to company TL
+## SL power development and consequences
 
 After the player reaches a certain TL for products, SL can increase the power in relation to politics and mafia. More influence in politics / mafia can improve the conditions on the market, but more features in politics / mafia depend on the power of SL connections mainly.
 
