@@ -148,6 +148,20 @@ The game does not contain a takeover function for a company, because the focus i
 
 The decisions depend on the influence too, but the decisions are related to a random research type in a company at the end of every quarter. The player can increase or decrease a certain research type with the decision with a probability depending on the influence.
 
+## Though control
+
+The though control features should have an impact on companies of different research fields, mafia and politics and their success. The possibilities of though control depends on the own research level of products and on a certain planet. In addition the effectiveness depends on the amount of market share on the mass control market.
+
+The amount of market share is the probability of a successfully though control operation. But if an operation fails, it will create violance and revolutions. This can decrease the influence values of the mass control market respectively your own influence values and can make operations of politics and mafia less successfull. A phase of violance and revolutions needs more investements into politics and mafia warfare to terminate it. The decreased influence will not increase while such a phase is in progress, but the values will get to the normal level after such a phase has been terminated.
+
+## More power for the player by using SL in relation to company TL
+
+After the player reaches a certain TL for products, SL can increase the power in relation to politics and mafia. More influence in politics / mafia can improve the conditions on the market, but more features in politics / mafia depend on the power of SL connections mainly.
+
+If the TL for SL power reaches a certain level, the event can be used e.g. to launch a story event, like a new planet expansion is possible. An early transfer/expansion to the new planet can be riskily if the new planet market has a higher TL, because the player with a lower TL needs a lot of money to gain a good market position there.
+
+E.g. the TL difference between own company and new planet market TL can be 20%. This difference can vary by using a special probability for each new planet. More planet stability reduces the amount of this difference and can make earlier trade/expansions more attractive.
+
 ## Trade with other planets
 
 The later game process includes the possibility to trade with other planets, especially with companies on other planets. But the trade feature depends on the costs for currency change. And the high of costs depend on the trust level between two planets. New connections to another planet have a low trust level. Normally the trust level increases with the age of the connection but the stability of a planet can have an impact on the trust level between two planets.
@@ -163,11 +177,3 @@ Functions to reduce the probability of instability:
 ## Expansions to other planets
 
 ... needs translations from the initial concept ...
-
-## More power for the player by using SL in relation to company TL
-
-After the player reaches a certain TL for products, SL can increase the power in relation to politics and mafia. More influence in politics / mafia can improve the conditions on the market, but more features in politics / mafia depend on the power of SL connections mainly.
-
-If the TL for SL power reaches a certain level, the event can be used e.g. to launch a story event, like a new planet expansion is possible. An early transfer/expansion to the new planet can be riskily if the new planet market has a higher TL, because the player with a lower TL needs a lot of money to gain a good market position there.
-
-E.g. the TL difference between own company and new planet market TL can be 20%. This difference can vary by using a special probability for each new planet. More planet stability reduces the amount of this difference and can make earlier trade/expansions more attractive.
