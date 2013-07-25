@@ -8,7 +8,7 @@ After that an modification API can be implemented into the game logic.
 
 You can change all pixi.js text elements by using the [styles.json](https://github.com/MKelm/mct/blob/master/lib/display/txt/styles.json) file from [lib/display/txt](https://github.com/MKelm/mct/tree/master/lib/display/txt).
 
-Each text style has a alpha numeric key with an array containing three values:
+Each text style has an alpha numeric key with an array containing three values:
 - text size in pixels, for base resolution 1280x1024
 - font name, like "Arial"
 - font color, like "red"
