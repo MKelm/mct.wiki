@@ -1,7 +1,5 @@
 This page contains more details about the simulation of markets, it is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept).
 
-* Version note: This article is for the first game alpha, which includes the simulation with one race on one planet (humans / earth).
-
 ## In and out for companies
 
 Companies of a market have ranks and CPU companies with a lower rank have a higher probability to going bankrupt. If a company leaves a market, a new company will be initialized in the under half of the market ranking, e.g. on position 26-50. The new company will get a random race, with race probabilities depending on the current market share of companies with a specific race. The research TL depends on other companies of the related race, and can be a little bit higher or lower than the average research TL value.
