@@ -1,6 +1,6 @@
 This page contains more details about the simulation of markets, it is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept).
 
-* Version note: This is the first alpha version, which should describe the simulation with one race on one planet (humans / earth) mainly.
+* Version note: This article is for the first game alpha, which includes the simulation with one race on one planet (humans / earth).
 
 ## In and out for companies
 
