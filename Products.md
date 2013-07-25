@@ -3,7 +3,7 @@ This page is part of the [game concept](https://github.com/MKelm/mct/wiki/Concep
 
 ## Introduction
 
-Products will be generated randomly for each technology level. This allows the player to write own titles and descriptions based on own ideas and own interpretation of technology levels and product purposes. The purposes of products depend on the combination and levels of technologies being used. 
+Products will be generated randomly for each technology level. This allows the player to write own titles and descriptions based on own ideas and own interpretation of technology levels and product purposes. That makes the product development in each game unique. The purposes of products depend on the combination and levels of technologies being used. 
 
 ## Technology combinations
 
