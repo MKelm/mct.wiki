@@ -3,15 +3,16 @@ This page is part of the [game concept](https://github.com/MKelm/mct/wiki/Concep
 
 ## Introduction
 
-Products depend on technology levels and single or combined technologies.
+Products will be generated randomly for each technology level. The purposes of products depend on the combination and levels of technologies being used. 
 
-## Technology combinations for products
-
+The technology combinations of products have five levels:
 - 1st: Products for single research fields
 - 2nd: First combinations of research fields like computer and net infrastructure
 - 3rd: More combinations between hardware and software
-- 4th: Combinations of advertisement and software
-- 5th: Combinations of drug effects and hardware
+- 4th: Combinations of advertisement and software / drug effects and hardware
+- 5th: Combinations between all technology types
+
+Lower TLs have a higher probability to get random products with lower technology combinations. Higher TLs have a higher probability to get random products with higher technology combinations.
 
 ### Reselling products to lower race based TLs
 
