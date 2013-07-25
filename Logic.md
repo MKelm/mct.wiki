@@ -30,6 +30,8 @@ Display JS: menu.js
 - More interactions
 - Interaction: End game -> call close function from node-webkit
 
+## Game
+
 Base JS: game.js (start function)
 - initialize random companies for technology markets
 - initialize random products for technology level 1
