@@ -45,6 +45,12 @@ In general the purposes depend on the used technology field:
 
 The purposes are rudimentary and should have a further impact on the market, politics and mafia. If more than one technology field has the same purpose the effect amount will be summarized.
 
+More ideas for purposes related to markets/institutions:
+- Drug use -> positive effect for mafia
+- Advertisement -> positive effect for advertisement market
+- Base product -> positive effect for hardware / software market, extensions possible
+- Tracking -> positive effect for software / politics
+
 ## Reselling products
 
 This is an approach to make reselling of productions (factories/offices) which produce a certain product to lower race based TLs possible. The customers can be other companies on the mass control market which have a lower TL than the own company. This feature needs more connections to other planets, because the own planet market might be to homogeneous.
