@@ -17,6 +17,6 @@ Each text style has a alpha numeric key with an array containing three values:
 
 You can change existing game languages and you can add new languages by using JSON-Files in the [lib/display/txt/lngs](https://github.com/MKelm/mct/tree/master/lib/display/txt/lngs) folder.
 
-A language file has a name containing the language in two lower-case characters and the region in two upper-case characters. Each language file contains a JSON object with language text keys which contain a "lt" prefix and five digits.
+A [language file](https://github.com/MKelm/mct/blob/master/lib/display/txt/lngs/en-US.json) has a name containing the language in two lower-case characters and the region in two upper-case characters. Each language file contains a JSON object with language text keys which contain a "lt" prefix and five digits.
 
 You have to use the same language text keys in every language file. If you want to enable another or a new language file, go to the display file [init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js) and change current language file in the related getJSON call to your selected file name.
