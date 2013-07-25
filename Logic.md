@@ -1,38 +1,44 @@
 This article contains development results for game logic.
 
 Display HTML: default.html 
+- jquery.js (external, header) 
 - pixi.js (external, header) 
-- init.js (base, header)
-- more js files for further implementations
-- init.js (display, body, includes logic start)
-- animate.js (display, body, further display logic)
+- init.js (base, header, includes init logic start)
+- animate.js (display, header)
+- menu.js (display, header)
+- logo.js (display, header)
+- init.js (display, body, includes further init logic start)
 
 ## Initialization
-Display JS: init.js
-- Set up pixi.js and window content for full screen
-- Call init function from init.js (base)
-- call add function from Start / logo.js (display)
-- continue with Start / animate.js (display)
 
 Base JS: init.js
-- initialize database / storage
-- initialize default values / variables
-
-## Start
-Display JS: logo.js
-- Add logo, title elements with textures
+- initialize base values object
+- initialize database / storage and important base values
 
 Display JS: animate.js
-- Wait some seconds
-- call add function from menu.js (display)
+- set empty base value array for animate settings (define setting objects with objects to animate)
+- includes animate function (loop function) with support for animate settings in base values
+
+Display JS: init.js
+- set important base values for display / pixi und assetsToLoad
+- wait on document ready and timeout of 10 milliseconds (for fullscreen detection)
+- Set up pixi.js and transparent auto-detection renderer
+- Get current display size ratio by using 1280x1024 as default size (all assets are designed for this size)
+- Request animation frame by calling animate function from animate.js (display)
+- load assets by assetsToLoad and call add logo function from Start / logo.js (display) after that
+
+## Start
+Display JS: logo.js (add function)
+- Add logo and rotating background with rotation animation
+- call add menu method from menu.js (display)
 
 Display JS: menu.js
-- Change to menu screen / elements
-- Interaction: Start game -> call start function from game.js (base)
-- More interactions
-- Interaction: End game -> call close function from node-webkit
+- Add menu title text
+- Add interaction button: Start game -> dummy alert message (currently, needs start game function)
+- Add interaction button: End game -> call close all windows function in node-webkit gui app
 
 ## Game
+Not implemented yet.
 
 Base JS: game.js (start function)
 - initialize random companies for technology markets
