@@ -33,17 +33,3 @@ The technology development gets more complex with a mixed market which contains 
 
 But this might be too expensive if you reach a new planet, because your own income related to your own product TL is to low. You can invest in companies with lower technology TL but they might change their TL
 later, because the technology markets improve their skills over a certain time more and more or not. It depends on the new market rank of the related technology company. If a company loses a lot of rank points and/or have a low rank overall the probability is higher that a company reduces it's TL. Higher ranks and/or higher wins in rank points can increase the probability to get a higher TL in the related technology company. The lower or higher TL might be introduced by another race, but technology companies of a mixed market can use TLs of other races.
-
-### Reselling products to lower race based TLs
-
-This is an approach to make reselling of productions (factories/offices) to lower race based TLs possible. The customers can be other companies on the mass control market which have a lower TL than the own company. This feature needs more connections to other planets, because the own planet market might be to homogeneous.
-
-The amount of the difference between the TL of each company in such a deal can finally increase the probability to resell the production. The income can increase too, but the effect is less high than the effect for the resell probability.
-
-## Technology combinations for products
-
-- 1st: Products for single research fields
-- 2nd: First combinations of research fields like computer and net infrastructure
-- 3rd: More combinations between hardware and software
-- 4th: Combinations of advertisement and software
-- 5th: Combinations of drug effects and hardware
