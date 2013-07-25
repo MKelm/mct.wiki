@@ -26,9 +26,9 @@ Special combinations can have product attributes, to signalize that the player h
 
 If the player has one ore more planets with a trade connection and a specific TL in satellite and net infrastructure technology, the random products can include "planet-to-planet" products. The player can add notes about planet-to-planet features into the product description. He has to add one or more trade connections for the related product to sell the product on the current planet, because these products will work in connection with products on other planets only. Like handies with a satellite connection and an acoustic translation software for conversations between different races.
 
-## Purposes
+## Purposes and effects
 
-In general the purposes depend on the used technology field:
+In general the purposes depend on the used technology field and can have several effects:
 * Hardware / Telephone: +1 interception, +1 communication
 * Hardware / Computer: +1 interception, +1 interaction
 * Hardware / Net infrastructure: +1 connection
@@ -45,8 +45,10 @@ In general the purposes depend on the used technology field:
 
 The purposes are rudimentary and should have a further impact on the market, politics and mafia. If more than one technology field has the same purpose the effect amount will be summarized. The high of positive effects depends on the product market share.
 
-More ideas for purposes related to markets/institutions:
+More ideas for effects related to markets/institutions:
 - Drug use -> positive effect for mafia
+- Drug use -> Increases the popularity of a product over a time, because people get addicted and want that their friends use it too
+- Drug use -> Risk, can decrease the product popularity after a time, if the product gets the probability of side effects
 - Advertisement -> positive effect for advertisement market
 - Base product -> positive effect for hardware / software market, extensions possible
 - Tracking -> positive effect for software / politics
