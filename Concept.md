@@ -87,7 +87,7 @@ The game contains another market for investments, it contains the advertisement 
 - Visual
 - Acoustic (cheapest research field)
 
-Each company will have a mixed share of fields and the whole costs for research successes will depend on this mixed shares. The funding companies do not have ranks, but the shares of research fields differs. It works like in technology/software companies, if the player reaches a certain level of influence in a certain funding company he can have access to research successes with a special investment every quarter and so on. An algorithm should change the shares of research fields every quarter a little bit, and the player should get information about these changes.
+Each company will have a mixed share of fields and the whole costs for research successes will depend on this mixed shares. The funding companies have ranks and additionally shares of research fields, which differ in each company. It works like in technology/software companies, if the player reaches a certain level of influence in a certain funding company he can have access to research successes with a special investment every quarter and so on. An algorithm should change the rank and the shares of research fields every quarter a little bit, and the player should get information about these changes.
 
 You can not make illegal research in this market, because the funding companies make their funding into different projects on the market at once and merge different research successes. The risk for illegal operations is to high in relation to the effort of setting up root kits in the funding companies and all related advertisement companies depending on the current project mix of a funding company.
 
