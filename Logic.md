@@ -11,7 +11,7 @@ Display HTML: default.html
 Display JS: init.js
 - Set up pixi.js and window content for full screen
 - Call init function from init.js (base)
-- Call start function from start.js (display)
+- use logo.js (display)
 
 Base JS: init.js
 - initialize database / storage
