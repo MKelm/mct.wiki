@@ -83,7 +83,7 @@ These operations have a high risk as usual for mafia operations.
 ## Advertisement investments and research
 
 The game contains another market for investments, it contains the advertisement market, but the access is limited. The contacts to this market are for funding companies only, which will have an effect on three fields:
-- Manipulation
+- Thoughs
 - Visual
 - Acoustic (cheapest research field)
 
