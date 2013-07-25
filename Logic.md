@@ -20,7 +20,7 @@ Display JS: animate.js
 - includes animate function (loop function) with support for animate settings in base values
 
 Display JS: init.js
-- set important base values for display / pixi und assetsToLoad
+- set important base values for display / pixi and assetsToLoad
 - wait on document ready and timeout of 10 milliseconds (for fullscreen detection)
 - Set up pixi.js and transparent auto-detection renderer
 - Get current display size ratio by using 1280x1024 as default size (all assets are designed for this size)
