@@ -1,7 +1,9 @@
+## Concept
+
 The story can relate to different fields:
-- to the player on earth and other planets
+- to the player
 - to the "Secret Lizards"
-- to politics and mafia on earth an other planets 
+- to politics and mafia
 
 Further notes:
 - a story process can depend on time or location
