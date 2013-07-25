@@ -24,7 +24,7 @@ Display JS: logo.js
 
 Display JS: animate.js
 - Wait some seconds
-- call menu function from menu.js (display)
+- call add function from menu.js (display)
 
 Display JS: menu.js
 - Change to menu screen / elements
