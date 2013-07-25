@@ -1,4 +1,5 @@
-This article is about the user interface of the game. It uses a tiny default HTML with CSS to set up a blank screen for a pixi.js 2D WebGL/Canvas graphics renderer which contains interaction elements. The display logic is written in JavaScript. JQuery is being used to add hotkey features.
+This article is about the user interface of the game. It uses a tiny default HTML with CSS to set up a blank screen for a pixi.js 2D WebGL/Canvas graphics renderer which contains interaction elements.  
+The display logic is written in JavaScript. JQuery is being used to add hotkey features.
 
 ## Start screen
 
