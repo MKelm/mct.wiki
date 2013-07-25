@@ -1,5 +1,10 @@
 This article contains development results for game logic.
 
+**Logic demonstrations**
+- [First game start logic with menu](http://www.youtube.com/watch?v=ZzGPdUKbQHE)
+
+## HTML default file with blank screen
+
 Display HTML: [default.html](https://github.com/MKelm/mct/blob/master/lib/display/default.html)
 - jquery.js (external, header) [for document.ready, hotkeys, json files with predefined game data]
 - pixi.js (external, header) [for webgl/canvas 2D graphics renderer]
