@@ -38,7 +38,7 @@ later, because the technology markets improve their skills over a certain time m
 
 This is an approach to make reselling of productions (factories/offices) to lower race based TLs possible. The customers can be other companies on the mass control market which have a lower TL than the own company. This feature needs more connections to other planets, because the own planet market might be to homogeneous.
 
-The amount of the difference between the TL of each company in such a deal can finally increase the probability to resell the production. The income can increase too, but the effect is less high than the effect for the probability.
+The amount of the difference between the TL of each company in such a deal can finally increase the probability to resell the production. The income can increase too, but the effect is less high than the effect for the resell probability.
 
 ## Technology combinations for products
 
