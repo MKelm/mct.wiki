@@ -1,8 +1,8 @@
-This article is about the user interface of the game. It uses HTML, CSS with transparent PNG images.
+This article is about the user interface of the game. It based on HTML and a tiny default CSS to set up a blank screen for a pixi.js 2D WebGL/Canvas renderer. The display logic is written in JavaScript, with connections to base game logic.
 
 ## Start screen
 
-...
+Contains a logo, with background, a menu / game title text and a start / quit button currently.
 
 ## Planet map screen
 
@@ -10,4 +10,4 @@ The planet map works like a Google Map. The planets are on a layer which is move
 
 ## Planet detail view
 
-The view contains a planet in full size on the screen. ...
+The view contains a planet in full size on the screen ...
