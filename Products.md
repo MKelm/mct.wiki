@@ -16,9 +16,30 @@ The technology combinations of products have five levels:
 - 4th: Combinations of advertisement and software / drug effects and hardware
 - 5th: Combinations between all technology types
 
-Lower TLs have a higher probability to get random products with lower technology combination levels. Higher TLs have a higher probability to get random products with higher technology combination levels. The needed TL of research fields increases with the current maximal research field TL.
+Lower TLs have a higher probability to get random products with lower technology combination levels. Higher TLs have a higher probability to get random products with higher technology combination levels. 
 
-### Reselling products to lower race based TLs
+The maximal TL of one research field is the current product TL. But technology combinations can include research fields with lower TLs too. Technology combinations depend on the maximal TL of a related research field. The allowed difference to lower TLs in other research fields is a fixed relative share of the maximal product TL.
+
+## Purposes
+
+In general the purposes depend on the used technology field:
+* Hardware / Telephone: +1 interception, +1 communication
+* Hardware / Computer: +1 interception, +1 interaction
+* Hardware / Net infrastructure: +1 connection
+* Hardware / Satellite: +1 communication
+* Software / Analysis: +1 analysis
+* Software / Security: +1 cracking
+* Software / Intelligence Agency: +1 spying
+* Advertisement / Acoustic: +1 manipulation
+* Advertisement / Visual: +2 manipulation
+* Advertisement / Thoughts: +3 manipulation
+* Drugs / Mood variations: +1 manipulation
+* Drugs / Hallucinations: +2 manipulation
+* Drugs / Acoustic Hallucinations: +3 manipulation
+
+The purposes are rudimentary and should have a further impact on the market, politics and mafia. If more than one technology field has the same purpose the effect amount will be summarized.
+
+## Reselling products to lower race based TLs
 
 This is an approach to make reselling of productions (factories/offices) which produce a certain product to lower race based TLs possible. The customers can be other companies on the mass control market which have a lower TL than the own company. This feature needs more connections to other planets, because the own planet market might be to homogeneous.
 
