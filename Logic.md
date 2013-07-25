@@ -1,8 +1,8 @@
 This article contains development results for game logic.
 
-Display HTML: default.html 
-- jquery.js (external, header) 
-- pixi.js (external, header) 
+Display HTML: default.html
+- jquery.js (external, header) [for document.ready and loading game json data]
+- pixi.js (external, header) [for webgl/canvas 2D graphics renderer]
 - init.js (base, header, includes init logic start)
 - animate.js (display, header)
 - menu.js (display, header)
