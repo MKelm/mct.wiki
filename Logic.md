@@ -21,7 +21,7 @@ Display JS: [animate.js](https://github.com/MKelm/mct/blob/master/lib/display/an
 
 Display JS: [init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js)
 - set important base values for display / pixi and assetsToLoad array
-- wait on document ready and timeout of 10 milliseconds (for fullscreen detection)
+- wait on document ready and timeout with a minimal time value (for correct full screensize)
 - Set up pixi.js and transparent auto-detection renderer
 - Get current display size ratio by using 1280x1024 as default size (all assets are designed for this size)
 - Starting frame animation in renderer by calling animate function from animate.js (display)
