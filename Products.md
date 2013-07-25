@@ -16,7 +16,7 @@ The technology combinations of products have five levels:
 - 4th: Combinations of advertisement and software / drug effects and hardware
 - 5th: Combinations between all technology types
 
-Lower TLs have a higher probability to get random products with lower technology combinations. Higher TLs have a higher probability to get random products with higher technology combinations.
+Lower TLs have a higher probability to get random products with lower technology combination levels. Higher TLs have a higher probability to get random products with higher technology combination levels. The needed TL of research fields increases with the current maximal research field TL.
 
 ### Reselling products to lower race based TLs
 
