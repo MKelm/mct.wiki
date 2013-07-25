@@ -7,16 +7,9 @@ The process of technology development is related to research with hardware, soft
 
 ## Technology on earth
 
-This part is important for the first alpha of the game concept. The part gives an rudimentary overview of the technology development process. The [story](https://github.com/MKelm/mct/wiki/Story) article can be extended by further notes for the story contents in relation to technology levels.
+The technology development on earth begins with an introduction in relation to the game story. The player has existing research knowledge of the player. This knowledge is the base for the first TL.
 
-The earth should contain round about ten TLs:
-- 1st / Requirements: Existing research knowledge of the player, see story for more about that / Includes: Basic technologies for hardware like cables for networks / analog telephone and for software e.g. with very limited net support
-- 2nd / Requirements: More research points / Includes: More advanced technology
-- 3rd-5th: More upgrades/improvements
-- 6th: Digital revolution / Deep package inspection
-- 7-9: More upgrades/improvements for digital technology / Wifi with upgrades
-- 10: First brain modulation and brain software
-In relation to the earth story, the TLs need a scale of ~100 years. 
+Then the first TL contains a set of simple random products. The max. amount of TLs does not depend on a specific planet, but in the later game process it gets more attractive to trade/expand to other planets.
 
 ### Notes for calculations of the technology development
 
