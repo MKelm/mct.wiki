@@ -1,0 +1,40 @@
+This article contains development results for game logic.
+
+## Initialization
+
+Display HTML: default.html 
+- pixi.js (external, header) 
+- init.js (base, header)
+- more js files for further implementations
+- init.js (display, body, includes logic start)
+
+Display JS: init.js
+- Set up pixi.js and window content for full screen
+- Call init function from init.js (base)
+- Call start function from start.js (display)
+
+Base JS: init.js
+- initialize database / storage
+- initialize default values / variables
+
+## Start
+
+Display JS: logo.js
+- Add logo, title elements with textures
+- Wait some seconds
+- call menu function from menu.js (display)
+
+Display JS: menu.js
+- Change to menu screen / elements
+- Interaction: Start game -> call start function from game.js (base)
+- More interactions
+- Interaction: End game -> call close function from node-webkit
+
+Base JS: game.js (start function)
+- initialize random companies for technology markets
+- initialize random products for technology level 1
+- call show function from planet.js (display)
+
+Display JS: planet.js (show function)
+- set planet element(s) and on screen windows for statistics
+- set element(s)/actions for interaction
