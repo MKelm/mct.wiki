@@ -121,6 +121,8 @@ A better equipment reduces the costs for employees slightly, because less employ
 
 Technology products can be combined with drugs too, e.g. for implantation with a special impact. And software can be combined with advertisement elements/functions too, e.g. to get a special type of manipulation. Of course combined technology / software products using drugs and advertisements are the most efficient control products.
 
+The mass control market have a level of customer demand for each product, if the player produces more than this level, the costs for production/distribution can get higher than the income because the player can not sell more products than demanded. The product price for customers depend on the current coverage of the customer demand.
+
 ## Product purpose and effects
 
 Depending on the product it can have one or more purposes and related effects, examples:
