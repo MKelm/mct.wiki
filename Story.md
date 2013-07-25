@@ -10,6 +10,10 @@ Further notes:
 - a story event can be fixed or can have a random time while a time period
 - read the [planets article](https://github.com/MKelm/mct/wiki/Planets) to get more information about story locations
 
+### Get access to new story events
+
+The SL contacts to politics and their secret agency contacts can generate new story events based on secret information on a planet. The player has to invest in a politics field to gain secret information. This action increases the probability to get story events with them. This might be helpful to combine new planet discoveries and new features with secret information.
+
 ## Earth, from 1984:
 
 The game sets all introduction events to a fictive date, the 1st January of 1984. The story begins in Europe with the first computer network EARN with the protocol UUCP and an email link to the USA released in 1984 (real event). The player is a german student, 24 years old, which has one of the first European email accounts because he is participating an academic research project at his university. He is well known for high marks in some important topics about new age technologies / software and psychology and has some rewards of academic contests. He gets an email from an US diplomat with information of the US intelligence agency containing information about some important research fields for future mass control technology and that this market would be very important in the future. The student decides to start with a new company to make research in the mass control technology using the information of the US diplomat / intelligence agency.
