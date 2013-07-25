@@ -14,6 +14,12 @@ The funding companies for advertisement technology and laboratories for drugs te
 
 The calculation of the advertisement / drugs market might be more complex for one company / laboratory but these markets do not have companies for each technology field. The current amount of technology companies for each technology field should be 50. For 4 hardware, 3 software, 1 advertisement, 1 drugs field(s) the overall amount of companies is 450.
 
+Maybe it might be useful to use 150 companies in the advertisement / drugs market, if 50 companies do not offer enough challenges. This should be tested in a later development phase for balancing.
+
 ## Mass Control Market
 
 This market is the market of the player's company. All companies on this market have a maximal product TL depending on research by investments in other companies. 
+
+The concept does not include a real simulation of this market yet. The game starts with the player's company and a random calculation with a specific probability can create a new company on this market. The maximal amount of companies on this market should be limited to 50.
+
+The other companies have no internal calculations yet, they are placeholders or dummies to simulate a market view. And they will be used as targets for illegal research operations, but these operations do not have an real effect on the other companies in the first version and the calculation for research points will be as mentioned in the main concept.
