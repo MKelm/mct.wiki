@@ -125,19 +125,7 @@ Technology products can be combined with drugs too, e.g. for implantation with a
 
 The mass control market have a level of customer demand for each product, if the player produces more than this level, the costs for production/distribution can get higher than the income because the player can not sell more products than demanded. The product price for customers depend on the current coverage of the customer demand.
 
-## Product purpose and effects
-
-Depending on the product it can have one or more purposes and related effects, examples:
-- Tracking (+ politics influence = more control for politics, + software markets influence = makes more tracking software possible)
-- Basic package (+ technology markets influence = makes more technology extensions possible)
-- Advertisement (+ advertisement market influence = makes more advertisement projects possible)
-- Drug use (+ mafia / drug market influence = users get addicted to drugs and want to use more drug types)
-
-The high of positive effects depends on the own company market share and the product share in the own company.
-
-Drugs use can have more effects:
-- Increases the popularity of a product over a time, because people get addicted and want that their friends use it too
-- Risk, can decrease the product popularity after a time, if the product gets the probability of side effects
+More about products and purposes [here](https://github.com/MKelm/mct/wiki/Products).
 
 ## Research decisions in other companies
 
