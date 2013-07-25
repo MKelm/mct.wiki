@@ -7,7 +7,7 @@ An old planet can be available after a random time period again. The availabilit
 
 ## Planets
 
-The amount of races on new planets can be between one and three and will be selected randomly. If a planet story has a specific content, it might be useful to set a minimum/maximum or fixed amount of races in relation to the planet story. Sometimes it might be useful too, to connect two planets if the story includes a dependency between two planets.
+A planet has three free race slots in every case. But the amount of races on new planets can be between one and three and will be selected randomly. If a planet has three races it will have no free slots left. If a planet story has a specific content, it might be useful to set a minimum/maximum or fixed amount of races in relation to the planet story. Sometimes it might be useful too, to connect two planets if the story includes a dependency between two planets.
 
 - Earth (1 race) / Anuka
 - Silius
@@ -21,7 +21,7 @@ The amount of races on new planets can be between one and three and will be sele
 
 ## Races
 
-The humans are the only race which is fixed on earth at the start of the game. All other races on further (old) planets will be selected randomly. The probability to discover a new race on a new planet is higher than to discover an existing race of the current available planets. The amount of the probability to rediscover an existing race depends on the amount of this race on the existing planets. 
+The humans are the only race which is fixed on earth at the start of the game. All other races on further (old) planets will be selected randomly. The probability to discover a new race on a new planet is higher than to discover an existing race of the current available planets. The amount of the probability to rediscover an existing race depends on the amount of this race on the existing planets. With higher TL the probability to discover more planets with more than one race increases.
 
 If a race has an important relation to a planet, the race can have a planet connection. The random calculation will include the race with the important connection in every case.
 
