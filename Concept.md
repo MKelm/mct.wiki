@@ -163,7 +163,9 @@ E.g. the TL difference between own company and new planet market TL can be 20%. 
 
 ## Trade with other planets
 
-The later game process includes the possibility to trade with other planets, especially with companies on other planets. But the trade feature depends on the costs for currency change. And the high of costs depend on the trust level between two planets. New connections to another planet have a low trust level. Normally the trust level increases with the age of the connection but the stability of a planet can have an impact on the trust level between two planets.
+The later game process includes the possibility to trade with other planets, especially with companies on other planets. The player has to donate in a special field of politics for trading first to get new laws for trading with other planets.
+
+Trading is the first feature which includes the costs for currency change. And the amount of costs depend on the trust level between two planets. New connections to another planet have a low trust level. Normally the trust level increases with the age of the connection but the stability of a planet can have an impact on the trust level between two planets.
 
 The stability can decrease by:
 - revolutions/violence as a result of failed though control operations
@@ -172,6 +174,12 @@ The stability can decrease by:
 
 Functions to reduce the probability of instability:
 - Investments in politics can reduce instability
+
+Further connections to new planets depend on the trust level of existing trade connections. The probability to find a new planet for trading increases every quarter, if the overall trust level do not decrease. After a new planet has been found, the probability will be an initial value again. Additionally the TL of satellite technology is a factor to increase the probability to find new planets for trading.
+
+A higher cash flow for trading increases the probability to get new products for trading. The income for own products and the income to resell products from other planets, depends on the difference in product TL. If a planet has races with higher TL it is more attractive to resell products from this planet. If a planet has races with lower TL it is more attractive to sell own products.
+
+Selling own products to other planets can be attractive too, if the player produces more than the customer demand. The income for a product unit is less high than on the current planet market, because the reseller has to pay the distribution costs on the other planet. If the player is a reseller of products, he has to pay the distribution costs too on the current planet. But the purchase price is less high than a production price.
 
 ## Expansions to other planets
 
