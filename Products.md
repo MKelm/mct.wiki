@@ -43,7 +43,7 @@ In general the purposes depend on the used technology field:
 * Drugs / Hallucinations: +2 manipulation
 * Drugs / Acoustic Hallucinations: +3 manipulation
 
-The purposes are rudimentary and should have a further impact on the market, politics and mafia. If more than one technology field has the same purpose the effect amount will be summarized.
+The purposes are rudimentary and should have a further impact on the market, politics and mafia. If more than one technology field has the same purpose the effect amount will be summarized. The high of positive effects depends on the product market share.
 
 More ideas for purposes related to markets/institutions:
 - Drug use -> positive effect for mafia
