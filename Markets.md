@@ -28,6 +28,6 @@ Maybe it might be useful to use 150 companies in the advertisement / drugs marke
 
 This market is the market of the player's company. All companies on this market have a maximal product TL depending on research by investments in other companies. 
 
-The concept does not include a real simulation of this market yet. The game starts with the player's company and a random calculation with a specific probability can create a new company on this market. The maximal amount of companies on this market should be limited to 50.
+The concept does not include a real simulation of this market yet. The game starts with the player's company and a random calculation with a specific probability can create a new company on this market every quarter. The maximal amount of companies on this market should be limited to 50.
 
 The other companies have no internal calculations yet, they are placeholders or dummies to simulate a market view. And they will be used as targets for illegal research operations as mentioned in the main concept. These operations do not have an effect on the other companies in the first version.
