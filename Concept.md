@@ -165,7 +165,7 @@ E.g. the TL difference between own company and new planet market TL can be 20%. 
 
 ## Trade with other planets
 
-The later game process includes the possibility to trade with other planets, especially with companies on other planets. The player has to donate in a special field of politics for trading first to get new laws for trading with other planets.
+The later game process includes the possibility to trade with other planets, especially with companies on other planets. The player has to donate in a special field of politics for trading first to get new laws for trading with other planets. The new planet will be selected randomly from the current available planet list.
 
 Trading is the first feature which includes the costs for currency change. And the amount of costs depend on the trust level between two planets. New connections to another planet have a low trust level. Normally the trust level increases with the age of the connection but the stability of a planet can have an impact on the trust level between two planets.
 
@@ -185,4 +185,6 @@ Selling own products to other planets can be attractive too, if the player produ
 
 ## Expansions to other planets
 
-... needs translations from the initial concept ...
+More donations for external politics and more planet stability can increase the probability to get a new planet connection for an expansion. The new planet will be selected randomly from the current available planet list. 
+
+In contrast to planets of trade connections, expansions need planets with a free race slot. The technology company TL of the player race on the new planet will depend on the TL of technology markets from the source planet race. E.g. if a human race have a maximal TL of 2 for technology companies, because they got new technologies from a TL 2 race, the technology companies of humans will start with TL 2 on the new planet.
