@@ -1,13 +1,11 @@
-The story page contains different story processes:
-- for the player on earth and other planets
-- for the "Secret Lizards"
-- for politics and mafia on earth an other planets 
-- for technology levels.
+The story can relate to different fields:
+- to the player on earth and other planets
+- to the "Secret Lizards"
+- to politics and mafia on earth an other planets 
 
 Further notes:
-- a story process can depend on time, location and/or technology level
+- a story process can depend on time or location
 - a story event can be fixed or can have a random time while a time period
-- read the [products article](https://github.com/MKelm/mct/wiki/Products) to get more information about technology levels
 - read the [planets article](https://github.com/MKelm/mct/wiki/Planets) to get more information about story locations
 
 ## Chapter 1, Earth, from 1984:
@@ -23,12 +21,6 @@ The "Shadow Lizards" have a special ability, they can transform their own experi
 The story of the "Shadow Lizards" continues, they will get access to a DNA clone technique for humans in the year of 2024. The game will simulate the first full clone with soul experience transfer of the player in the year 2048 when he is 84 years old and his clone 24. This new technique allows to use the same human with increasing experience while the whole play time.
 
 The game should contain more story events for politics, mafia and "Shadow Lizards" too.
-
-### Technology
-
-The technology story is related to technology levels for products of the player company.
-
-- Technology Level 1: The student uses his existing experiences in new age technology / software and with experiences by secret contacts of mafia and the advertisement industry. The level is based on real existing developments of 1970-1984 mainly.
 
 ## Chapter 2, Silius, from 2084:
 
