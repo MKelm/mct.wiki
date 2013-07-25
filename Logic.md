@@ -5,14 +5,14 @@ Display HTML: default.html
 - init.js (base, header)
 - more js files for further implementations
 - init.js (display, body, includes logic start)
-- logo.js (display, body, further display logic)
 - animate.js (display, body, further display logic)
 
 ## Initialization
 Display JS: init.js
 - Set up pixi.js and window content for full screen
 - Call init function from init.js (base)
-- continue with Start / logo.js (display)
+- call add function from Start / logo.js (display)
+- continue with Start / animate.js (display)
 
 Base JS: init.js
 - initialize database / storage
@@ -21,10 +21,8 @@ Base JS: init.js
 ## Start
 Display JS: logo.js
 - Add logo, title elements with textures
-- continue with animate.js (display)
 
 Display JS: animate.js
-- Add logo, title elements with textures
 - Wait some seconds
 - call menu function from menu.js (display)
 
