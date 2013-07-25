@@ -13,8 +13,8 @@ List of free job positions in the MCT Team:
 - 2D GFX artist for concepts / planets / products / UI elements and more
 - Sound artist for background music and events / effects
 - Story/Concept co-writers
-- Programmer JavaScript
-- UI designer using HTML/CSS for themes 
+- Game logic programmer JavaScript
+- Graphic logic programmer Javascript with pixi.js 
 
 MKelm is maintaining the concept/story development in the wiki, you can join this process by adding / commenting issues for the concept/story milestones. You should not edit wiki articles about the concept/story directly. New wiki articles and wiki changes are better for the later development process. Then you can help to develop algorithms and solutions for the game in the wiki or with issues too. So you do not need knowledge about specific languages or the engine/framework absolutely, to do this.
 
