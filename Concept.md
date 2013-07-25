@@ -91,6 +91,8 @@ Each company will have a mixed share of fields and the whole costs for research 
 
 You can not make illegal research in this market, because the funding companies make their funding into different projects on the market at once and merge different research successes. The risk for illegal operations is to high in relation to the effort of setting up root kits in the funding companies and all related advertisement companies depending on the current project mix of a funding company.
 
+The costs for research with companies which uses a mixed share of technology fields is cheaper but makes the handling more complex, because this solution offers more variations of research speeds in different fields. So it might need more investments in more companies to get a more or less stable speed.
+
 An example for the amount of funding companies can be 50.
 
 ## Drug investments and research
