@@ -1,25 +1,29 @@
 This article contains development results for game logic.
 
-## Initialization
-
 Display HTML: default.html 
 - pixi.js (external, header) 
 - init.js (base, header)
 - more js files for further implementations
 - init.js (display, body, includes logic start)
+- logo.js (display, body, further display logic)
+- animate.js (display, body, further display logic)
 
+## Initialization
 Display JS: init.js
 - Set up pixi.js and window content for full screen
 - Call init function from init.js (base)
-- use logo.js (display)
+- continue with Start / logo.js (display)
 
 Base JS: init.js
 - initialize database / storage
 - initialize default values / variables
 
 ## Start
-
 Display JS: logo.js
+- Add logo, title elements with textures
+- continue with animate.js (display)
+
+Display JS: animate.js
 - Add logo, title elements with textures
 - Wait some seconds
 - call menu function from menu.js (display)
