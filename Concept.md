@@ -96,7 +96,6 @@ An example for the amount of funding companies can be 50.
 ## Drug investments and research
 
 It works like the investments in advertisement funding companies, you can invest in different drug laboratories with different shares of research fields:
-- Though changes 
 - Acoustic hallucinations
 - Hallucinations
 - Mood variations (cheapest research field)
