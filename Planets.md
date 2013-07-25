@@ -10,7 +10,7 @@ An old planet can be available after a random time period again. The availabilit
 The amount of races on new planets can be between one and three and will be selected randomly. If a planet story has a specific content, it might be useful to set a minimum/maximum or fixed amount of races in relation to the planet story. Sometimes it might be useful too, to connect two planets if the story includes a dependency between two planets.
 
 - Earth (1 race) / Anuka
-- Silius (2 races, connection to Earth)
+- Silius (2 races with one free slot, connection to Earth)
 - Almera
 - Nasatan
 - Omeru
