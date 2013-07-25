@@ -1,6 +1,6 @@
 This article contains development results for game logic.
 
-**Logic demonstrations**
+**Logic demonstrations on YouTube**
 - [First game start logic with menu](http://www.youtube.com/watch?v=ZzGPdUKbQHE)
 
 ## HTML default file with blank screen
