@@ -22,4 +22,4 @@ This market is the market of the player's company. All companies on this market 
 
 The concept does not include a real simulation of this market yet. The game starts with the player's company and a random calculation with a specific probability can create a new company on this market. The maximal amount of companies on this market should be limited to 50.
 
-The other companies have no internal calculations yet, they are placeholders or dummies to simulate a market view. And they will be used as targets for illegal research operations, but these operations do not have an real effect on the other companies in the first version and the calculation for research points will be as mentioned in the main concept.
+The other companies have no internal calculations yet, they are placeholders or dummies to simulate a market view. And they will be used as targets for illegal research operations. But these operations do not have a real effect on the other companies in the first version. The calculation for research points will be as mentioned in the main concept.
