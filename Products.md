@@ -3,7 +3,11 @@ This page is part of the [game concept](https://github.com/MKelm/mct/wiki/Concep
 
 ## Introduction
 
-Products will be generated randomly for each technology level. The purposes of products depend on the combination and levels of technologies being used. 
+Products will be generated randomly for each technology level. This allows the player to write own titles and descriptions based on own ideas and own interpretation of technology levels and product purposes. The purposes of products depend on the combination and levels of technologies being used. 
+
+## Technology combinations
+
+Technology combinations are research field combinations too. The technology level of each research field and the complexity of the combination define the production costs of a product unit.
 
 The technology combinations of products have five levels:
 - 1st: Products for single research fields
