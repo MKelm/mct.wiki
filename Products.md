@@ -20,6 +20,12 @@ Lower TLs have a higher probability to get random products with lower technology
 
 The maximal TL of one research field is the current product TL. But technology combinations can include research fields with lower TLs too. Technology combinations depend on the maximal TL of a related research field. The allowed difference to lower TLs in other research fields is a fixed relative share of the maximal product TL.
 
+### Special combinations
+
+Special combinations can have product attributes, to signalize that the player has to use and to describe the product in a special way.
+
+If the player has one ore more planets with a trade connection and a specific TL in satellite and net infrastructure technology, the random products can include "planet-to-planet" products. The player can add notes about planet-to-planet features into the product description. He has to add one or more trade connections for the related product to sell the product on the current planet, because these products will work in connection with products on other planets only. Like handies with a satellite connection and an acoustic translation software for conversations between different races.
+
 ## Purposes
 
 In general the purposes depend on the used technology field:
