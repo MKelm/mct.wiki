@@ -39,7 +39,7 @@ In general the purposes depend on the used technology field:
 
 The purposes are rudimentary and should have a further impact on the market, politics and mafia. If more than one technology field has the same purpose the effect amount will be summarized.
 
-## Reselling products to lower race based TLs
+## Reselling products
 
 This is an approach to make reselling of productions (factories/offices) which produce a certain product to lower race based TLs possible. The customers can be other companies on the mass control market which have a lower TL than the own company. This feature needs more connections to other planets, because the own planet market might be to homogeneous.
 
