@@ -10,9 +10,9 @@ As mentioned in the main concept article the company rank should be changed a li
 
 As mentioned in the main concept article, the research speed depends on the rank and the research TL, and a new research TL in a certain company will stop the research process for the player, until he made more investments for the new research TL. More details about research costs in the main concept article.
 
-The funding companies for advertisement technology and laboratories for drugs technology have ranks too, but includes different shares of 3 technology fields in each company / laboratory. The overall research speed depends on the rank and the speed of a certain research field depends on the share of this field in the company and it's research TL. The share of research fields should change a little bit every quarter too. If a research field gets a higher research TL the player has to pay something to start with the next, higher research process. More details in the main concept article.
+The funding companies for advertisement technology and laboratories for drugs technology have ranks too, but includes different shares of 3 technology fields in each company / laboratory. The research speed depends on the rank, the race TL and the speed of a certain research field which additionally depends on the share of this field in the company and it's research TL. The share of research fields should change a little bit every quarter too and do not have a range in the random values to keep the share values. If a research field gets a higher research TL the player has to pay something to start with the next, higher research process. More details in the main concept article.
 
-The current amount of technology companies for each technology field should be 50. For 4 hardware, 3 software, 1 advertisement, 1 drugs field(s) the amount of companies is 450 companies.
+The calculation of the advertisement / drugs market might be more complex for one company / laboratory but these markets do not have companies for each technology field. The current amount of technology companies for each technology field should be 50. For 4 hardware, 3 software, 1 advertisement, 1 drugs field(s) the overall amount of companies is 450.
 
 ## Mass Control Market
 
