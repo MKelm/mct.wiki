@@ -9,7 +9,7 @@ An old planet can be available after a random time period again. The availabilit
 
 A planet has three free race slots in every case. But the amount of races on new planets can be between one and three and will be selected randomly. If a planet has three races it will have no free slots left. If a planet story has a specific content, it might be useful to set a minimum/maximum or fixed amount of races in relation to the planet story. Sometimes it might be useful too, to connect two planets if the story includes a dependency between two planets.
 
-The connections between planets are limited. A planet can have maximal three trade connections and three expansion connections. The player can have maximal 20 planets overall with maximal 30 trade connections overall. The values can be changed in a later development phase for balancing.
+The connections between planets are limited. A planet can have maximal three trade connections and three expansion connections. The player can have maximal 20 planets overall with maximal 30 trade connections overall. Expansion connections include trading functions. The maximal connection amounts can be changed in a later development phase for balancing.
 
 - Earth (1 race) / Anuka
 - Silius
