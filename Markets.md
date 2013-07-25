@@ -1,0 +1,19 @@
+This page contains more details about the simulation of markets, it is part of the [game concept](https://github.com/MKelm/mct/wiki/Concept).
+
+* Version note: This is the first alpha version, which should describe the simulation with one race on one planet (humans / earth) mainly.
+
+## Technology markets
+
+Technology markets contains companies for different research / technology fields which depend on entry TLs related to a race. A technology market has more companies with a higher race (TL) than a lower race (TL) when the planet's markets will be initialized. A random calculation with probabilities in relation to the company rank in a market can change the TL of a company in the further process to another race TL, but the company's race will be the same as before. 
+
+As mentioned in the main concept article the company rank should be changed a little bit every quarter. Technology companies do not have further dependencies, so it is an easy random calculation for a negative or positive change by using a probability. If the random value for a negative change is higher than the value for a positive change, the rank will be changed to the next lower position and vice versa. A specific range of these values will be ignored to keep the rank.
+
+As mentioned in the main concept article, the research speed depends on the rank and the research TL, and a new research TL in a certain company will stop the research process for the player, until he made more investments for the new research TL. More details about research costs in the main concept article.
+
+The funding companies for advertisement technology and laboratories for drugs technology have no ranks but different shares of 3 technology fields in each company / laboratory. The research speed depends on the share of each research field in each company. If a research field gets a higher research TL the player has to pay something to start with the next, higher research process. More details in the main concept article.
+
+The current amount of technology companies for each technology field should be 50. For 4 hardware, 3 software, 1 advertisement, 1 drugs field(s) the amount of companies is 450 companies.
+
+## Mass Control Market
+
+This market is the market of the player's company. All companies on this market have a maximal product TL depending on research by investments in other companies. 
