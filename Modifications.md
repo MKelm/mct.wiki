@@ -20,3 +20,13 @@ You can change existing game languages and you can add new languages by using JS
 A [language file](https://github.com/MKelm/mct/blob/master/lib/display/txt/lngs/en-US.json) has a name containing the language in two lower-case characters and the region in two upper-case characters. Each language file contains a JSON object with language text keys which contain a "lt" prefix and five digits. The text values are string values.
 
 You have to use the same language text keys in every language file. If you want to enable another or a new language file, go to the display file [init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js) and change current language file in the related getJSON call to your selected file name.
+
+## Change / add graphic assets
+
+If you want to change or add graphic assets be careful:
+- all graphic assets should be designed for a 1280x1024 screen resolution
+- the game will scale the assets in relation to the base screen resolution automatically
+- you have to add all graphic assets to a sprite sheet, [more about that](http://www.codeandweb.com/what-is-a-sprite-sheet)
+- if you do not want to use texture packer, you can use a [non-commercial tool](http://peepsquest.github.io/tutorials/creatingSpritesheets.html) too
+- add your new graphic assets by using *new PIXI.Sprite.fromFrame("framename.png");*
+- framename.png is the file name of the related asset in the [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json)
