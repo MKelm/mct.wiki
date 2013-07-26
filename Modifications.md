@@ -25,7 +25,7 @@ You have to use the same language text keys in every language file. If you want 
 
 If you want to change or add graphic assets be careful:
 - all graphic assets should be designed for a 1280x1024 screen resolution
-- the game will scale the assets in relation to the base screen resolution automatically
+- the game will scale the assets in relation to this and the current screen resolution automatically
 - you have to add all graphic assets to a sprite sheet, [more about that](http://www.codeandweb.com/what-is-a-sprite-sheet)
 - if you do not want to use texture packer, you can use a [non-commercial tool](http://peepsquest.github.io/tutorials/creatingSpritesheets.html) too
 - add your new graphic assets by using *new PIXI.Sprite.fromFrame("framename.png");*
