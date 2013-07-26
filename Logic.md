@@ -10,8 +10,8 @@ Display HTML: [default.html](https://github.com/MKelm/mct/blob/master/lib/displa
 - pixi.js (external, header) [for webgl/canvas 2D graphics renderer]
 - init.js (base, header, includes init logic start)
 - animate.js (display, header)
-- menu.js (display, header)
-- logo.js (display, header)
+- sceneMenu.js (display, header)
+- scenePlanet.js (display, header)
 - init.js (display, body, includes further init logic start)
 
 ## Initialization
@@ -23,6 +23,7 @@ Base JS: [init.js](https://github.com/MKelm/mct/blob/master/lib/base/init.js)
 Display JS: [animate.js](https://github.com/MKelm/mct/blob/master/lib/display/animate.js)
 - set empty base value array for animate settings (define setting objects with objects to animate)
 - includes animate function (loop function) with support for animate settings in base values
+- includes toggle function for current scene visibility
 
 Display JS: [init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js)
 - set important base values for display / pixi and assetsToLoad array
@@ -31,26 +32,22 @@ Display JS: [init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.
 - Get current display size ratio by using 1280x1024 as default size (all assets are designed for this size)
 - Starting frame animation in renderer by calling animate function from animate.js (display)
 - Load all assets by using assetsToLoad 
-- Finally call add logo function from Start / logo.js (display) 
+- Finally call add function from Menu / sceneMenu.js (display) 
 
-## Start
-Display JS: [logo.js](https://github.com/MKelm/mct/blob/master/lib/display/logo.js) (add function)
-- Add logo and rotating background with rotation animation
-- call add menu method from menu.js (display)
-
-Display JS: [menu.js](https://github.com/MKelm/mct/blob/master/lib/display/menu.js) (add function)
+## Menu
+Display JS: [sceneMenu.js](https://github.com/MKelm/mct/blob/master/lib/display/sceneMenu.js) (add function)
+- Add game logo and rotating background with rotation animation
 - Add menu title text
-- Add interaction button: Start game -> dummy alert message (currently, needs start game function)
+- Add interaction button: Start game -> call add function from Game / scenePlanet.js (display)
 - Add interaction button: End game -> call close all windows function in node-webkit gui app
 
 ## Game
-Not implemented yet.
+Display JS: [scenePlanet.js](https://github.com/MKelm/mct/blob/master/lib/display/scenePlanet.js) (show function)
+- call initialize function from game.js (base)
+- set planet element(s) and on screen windows for statistics (todo)
+- set element(s)/actions for interaction (todo)
 
-Base JS: game.js (start function)
+Base JS: game.js (initialize function) (todo)
 - initialize random companies for technology markets
 - initialize random products for technology level 1
 - call show function from planet.js (display)
-
-Display JS: planet.js (show function)
-- set planet element(s) and on screen windows for statistics
-- set element(s)/actions for interaction
