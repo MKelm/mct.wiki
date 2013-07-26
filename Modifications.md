@@ -33,6 +33,18 @@ If you want to change or add graphic assets be careful:
 - add your new graphic assets by using *new PIXI.Sprite.fromFrame("framename.png");*
 - framename.png is the file name of the related asset in the [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json)
 
+### Make a high resolutions package
+
+If you do not want to use high scaled images in a high resolutions like 1600x1200 because the base resolution is 1024x768, you can add a high resolutions package:
+- you have to make all assets in a higher resolution optimized for 1600x1200
+- you can add a new sub-folder in ["gfx"](https://github.com/MKelm/mct/tree/master/lib/display/gfx) like "high"
+- add your graphics there and create a seperate [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json) file in the "high" folder
+- the sprite sheet should include the high resolution images only
+- the file names of low resolution and high resolution versions must be the same
+- edit the [display/init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js) and change the *mct.display.width* value and *mct.display.height* value to your destination resolution
+- change the path of the spritesheet.json in the *mct.assetsToLoad* array to your "high" folder
+- start the game with your high resolution graphics!
+
 ## Change / add scene popups
 
 You can change or add scene popups. Popups contains primitive layers with a background color and an optional border. You can set layer titles and menus with interaction buttons at different positions. To combine different layers in one popup you can use special popup functions. The current aim is to add more content elements for a popup by using more JSON configuration properties.
