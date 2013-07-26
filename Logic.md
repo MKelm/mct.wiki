@@ -40,12 +40,14 @@ Display JS: [sceneMenu.js](https://github.com/MKelm/mct/blob/master/lib/display/
 - Add menu title text
 - Add interaction button: Start game -> call add function from Game / scenePlanet.js (display)
 - Add interaction button: End game -> call close all windows function in node-webkit gui app
+- includes toggle function for menu scene visibility
 
 ## Game
 Display JS: [scenePlanet.js](https://github.com/MKelm/mct/blob/master/lib/display/scenePlanet.js) (show function)
 - call initialize function from game.js (base)
 - set planet element(s) and on screen windows for statistics (todo)
 - set element(s)/actions for interaction (todo)
+- includes toggle function for planet scene visibility
 
 Base JS: game.js (initialize function) (todo)
 - initialize random companies for technology markets
