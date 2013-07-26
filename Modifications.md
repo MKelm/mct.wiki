@@ -1,4 +1,4 @@
-This article contaisn information about details how to change different parts of the game to add own modifications in the game.
+This article contains information about details how to change different parts of the game to add own modifications in the game.
 
 Look into the [logic article](https://github.com/MKelm/mct/wiki/Logic) to get an overview about the the game logic.
 
