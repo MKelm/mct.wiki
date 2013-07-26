@@ -21,6 +21,10 @@ A [language file](https://github.com/MKelm/mct/blob/master/lib/display/txt/lngs/
 
 You have to use the same language text keys in every language file. If you want to enable another or a new language file, go to the display file [init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js) and change current language file in the related getJSON call to your selected file name.
 
+## Change / add company names
+
+All planets and technology fields have their own company names. Each field has 1000 random names currently. The names have been generated with this [tool](https://github.com/MKelm/mct/blob/master/lib/base/tools/namegen.html). But you can change and add company names as you like. Open a [names.json](https://github.com/MKelm/mct/blob/master/lib/base/data/planets/anuka/companies/hardware/names.json) file and change the strings of the array elements.
+
 ## Change / add graphic assets
 
 If you want to change or add graphic assets be careful:
