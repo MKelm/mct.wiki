@@ -1,10 +1,9 @@
 The node-webkit engine, jQuery and pixi.js uses MIT licenses like [this](https://github.com/MKelm/mct/blob/master/bin/LICENSE) which are compatible with the GPLv3.
 External libraries with other licenses have to be compatible with the GPLv3.
 
-All MCT game files should contain a copyright header with a license statement for [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE).  
- Some img (image) folders might contain a Creative Commons [license](https://github.com/MKelm/mct/blob/master/lib/img/web/LICENSE), e.g. the web folder, to make the distribution of some images easier. But the CC 3.0 license is incompatible with functional GPLv3 game content. The web folder is a good example for a non-functional game content, because the files are not used by any function in the game. More about that [here](http://wiki.creativecommons.org/GPL_compatibility_use_cases).
+All MCT games files should contain a copyright header with a license statement for [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE). For some files comments are not possible.
 
-The game can contain background music with a CC license, but sound effects need the game GPLv3 license, because they have a direct connections to game functions.
+Some image folders and the sound folder might contain a Creative Commons [license](https://github.com/MKelm/mct/blob/master/lib/img/web/LICENSE), e.g. the web folder. But the CC 3.0 license is incompatible with functional content. More about that [here](http://wiki.creativecommons.org/GPL_compatibility_use_cases).
 
 Wiki articles are files in the MCT wiki git repository. The wiki files / articles are licensed under the [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE) like the MCT game files.
 
