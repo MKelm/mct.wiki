@@ -30,3 +30,9 @@ If you want to change or add graphic assets be careful:
 - if you do not want to use texture packer, you can use a [non-commercial tool](http://peepsquest.github.io/tutorials/creatingSpritesheets.html) too
 - add your new graphic assets by using *new PIXI.Sprite.fromFrame("framename.png");*
 - framename.png is the file name of the related asset in the [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json)
+
+## Change / add scene popups
+
+You can change or add scene popups. Popups contains primitive layers with a background color and an optional border. You can set layer titles and menus with interaction buttons at different positions. To combine different layers in one popup you can use special popup functions. The current aim is to add more content elements for a popup by using more JSON configuration properties.
+
+Look here for the [current logic](https://github.com/MKelm/mct/blob/master/lib/display/popup.js) of the popup builder and the available [JSON configuration](https://github.com/MKelm/mct/blob/master/lib/display/popups/planetCompanies.json).
