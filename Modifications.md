@@ -45,6 +45,18 @@ If you do not like the scaled images in a high resolutions like 1600x1200, becau
 - change the path of the spritesheet.json in the [*mct.assetsToLoad*](https://github.com/MKelm/mct/blob/master/lib/display/init.js#L46) array to your "high" folder
 - start the game with your high resolution graphics!
 
+### Add widescreen support
+
+The game does not support widescreen resolutions currently. But this is a start:
+1st: Change [*mct.display.height*]((https://github.com/MKelm/mct/blob/master/lib/display/init.js#L33) to 720
+
+That change will fix the screen width on widescreens, but after that not all screen elements at the top and bottom will be visible.
+
+You have to add more changes into the display logic, to rearrange the elements on a widescreen in a proper way, and to keep all elements in the visible area.
+
+Maybe the game will get a real layout manager in future to fix this problem.
+
+
 ## Change / add scene popups
 
 You can change or add scene popups. Popups contains primitive layers with a background color and an optional border. You can set layer titles and menus with interaction buttons at different positions. To combine different layers in one popup you can use special popup functions. The current aim is to add more content elements for a popup by using more JSON configuration properties.
