@@ -35,7 +35,7 @@ If you want to change or add graphic assets be careful:
 
 ### Make a high resolutions package
 
-If you do not like the scaled images in a high resolutions like 1600x1200, because the base resolution is 1280x1024, you can add a high resolutions package:
+If you do not like the scaled images in a high resolutions like 1600x1200, because the base resolution is 1280x1024, you can add a high resolution package:
 - you have to make all assets in a higher resolution optimized for 1600x1200
 - you can add a new sub-folder in ["gfx"](https://github.com/MKelm/mct/tree/master/lib/display/gfx) like "high"
 - add your graphics there and create a seperate [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json) file in the "high" folder
