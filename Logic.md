@@ -1,4 +1,4 @@
-This article contains development results for game logic.
+This article contains development results for game logic. But there is no warranty that this article is up to date and complete. You should use it as an introduction into the game logic only, and look into the source code / documentation after that.
 
 **Logic demonstrations on YouTube**
 - [First game start logic with menu interaction](http://www.youtube.com/watch?v=ZzGPdUKbQHE)
