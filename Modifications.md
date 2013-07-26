@@ -41,8 +41,8 @@ If you do not like the scaled images in a high resolutions like 1600x1200, becau
 - add your graphics there and create a seperate [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json) file in the "high" folder
 - the sprite sheet should include the high resolution images only
 - the file names of low resolution and high resolution versions must be the same
-- edit the [display/init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js) and change the *mct.display.width* value and *mct.display.height* value to your destination resolution
-- change the path of the spritesheet.json in the *mct.assetsToLoad* array to your "high" folder
+- edit the [display/init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js#L32) and change the *mct.display.width* value and *mct.display.height* value to your destination resolution
+- change the path of the spritesheet.json in the [*mct.assetsToLoad*](https://github.com/MKelm/mct/blob/master/lib/display/init.js#L46) array to your "high" folder
 - start the game with your high resolution graphics!
 
 ## Change / add scene popups
