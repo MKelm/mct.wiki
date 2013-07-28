@@ -23,6 +23,19 @@ All activation functions can be combined with a probabilty function.
 
 Note: The selected pool of events for a random selection is a precondition, because the selection does not use all events randomly. But the game should seperate different event types in pools.
 
+### Activation count and limit
+
+All events have an activation count and you can define a limit for activation.
+E.g. a one time event has a limit=1.
+
+### Queue
+
+All events should use a specified queue table. That is e.g. useful for one semi-random event which will be calculated for the year 25 in the year 10 (range year 10-50). And all the queue can be used like a "quest log" you maybe know from an RPG game. 
+
+Additionally the activation count works with a queue only. The count needs a queue entry. If the event has a limit of 1 and has an activation count of 1 and is done, it will be ignored in event functions.
+
+Otherwise if the limit is higher than 1, an activation time reset will be performed, to put it to the top position of the queue.
+
 ## Probability
 
 A probability function can use one or more dices like the [20d](http://en.wikipedia.org/wiki/Twenty-sided_polyhedral_die#Non-cubic) to dice the probability.
