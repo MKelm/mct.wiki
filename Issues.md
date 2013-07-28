@@ -1,6 +1,20 @@
 This article contains help topics for the [MCT issues](https://github.com/MKelm/mct/issues) interface.
 
+## General usage
+
 The issues interface is like a forum, you can create threads (issues) and add posts (comments) to it. And you can write into one or more categories (labels).
+
+## Search
+
+The issues interface does not offer a real search function and search engines do not create an index of the issues pages. 
+
+But if you want to reduce the probability for a duplicate, you can perform several actions:
+- click on a finished milestone to add a milestone filter and to open all closed issues from the milestone
+- or click on "n Closed" to show all closed issues
+- additionally you can select the label "idea" to get all closed ideas
+- additionally you can use a milestone filter here too
+
+The probability to find a duplicate of your issue idea in closed issues by using filters is much higher and more easy than to search in all existing issues.
 
 ## References
 If you want to refer to another issue, simply paste the URL of the issue inside the new issue. A link in each issue will be generated.
