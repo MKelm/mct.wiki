@@ -4,7 +4,7 @@ This article contains help topics for the [MCT issues](https://github.com/MKelm/
 
 The issues interface is like a forum, you can create threads (issues) and add posts (comments) to it. And you can write into one or more categories (labels).
 
-## Search
+## Search duplicates
 
 The issues interface does not offer a real search function and search engines do not create an index of the issues pages. 
 
