@@ -23,7 +23,7 @@ All activation types can be combined with a probabilty function.
 
 A probability function can use one or more dices like the [20d](http://en.wikipedia.org/wiki/Twenty-sided_polyhedral_die#Non-cubic) to dice the probability.
 [Here](http://upload.wikimedia.org/wikipedia/commons/6/6a/Wahrscheinlichkeit_W6.png) is the diagram of the probability for one to five 6d dices.
-The can have a one or more fixed target values or a range of target values.
+You can define one or more fixed target values or a range of target values a probability function.
 
 ## Story elements
 
