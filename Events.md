@@ -28,7 +28,7 @@ Note: The selected pool of events for a random selection is a precondition, beca
 All events have an activation count and you can define a limit for activation.
 E.g. a one time event has a limit=1.
 
-### Queue
+## Queue
 
 All events should use a specified queue table. That is e.g. useful for one semi-random event which will be calculated for the year 25 in the year 10 (range year 10-50). And all the queue can be used like a "quest log" you maybe know from an RPG game. 
 
