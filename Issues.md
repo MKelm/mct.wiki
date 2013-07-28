@@ -1,7 +1,9 @@
 This article contains help topics for the [MCT issues](https://github.com/MKelm/mct/issues) interface.
 
+The issues interface is like a forum, you can create threads (issues) and can add posts (comments) to it. And you can write into one or more categories (labels).
+
 ## References
-If you want refer on another issue, simply paste the URL of the issue inside the new issue. A link in each issue will be generated.
+If you want to refer on another issue, simply paste the URL of the issue inside the new issue. A link in each issue will be generated.
 
 ## Labels (Categories)
 
