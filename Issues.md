@@ -19,7 +19,7 @@ The probability to find a duplicate of your issue idea in closed issues by using
 ## References
 If you want to refer to another issue, simply paste the URL of the issue inside the new issue. A link in each issue will be generated.
 
-## Labels (Categories)
+## Labels
 
 You can set one or more labels for a issue:
 - extensions: Issue extends an existing game content / idea mainly
