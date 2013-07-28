@@ -21,7 +21,7 @@ If you want to refer to another issue, simply paste the URL of the issue inside 
 
 ## Labels
 
-You can set one or more labels for a issue:
+You can set one or more labels for an issue:
 - extensions: Issue extends an existing game content / idea mainly
 - idea: Issue contains a completely new idea
 - announcement: Issue about something important happened 
