@@ -39,7 +39,8 @@ You can ignore this function, if you want.
 
 ## Milestones
 
-All issues can be part of a milestones. Some types of milestones are available:
+All issues can be part of a milestone.  
+Some types of milestones are available:
 - Concept milestones
 - Story milestones
 - User interface milestones
