@@ -73,7 +73,7 @@ Additionally an one or more objectives can be linked to a single event decision.
 
 An event can be a precondition for other events. If the event contains decisions and/or objectives the event will create a result value. The result value can be an additional precondition for one or more next events.
 
-### Example: Event with objectives and two decisions
+### Example: Event with objectives and decisions
 
 An event has 4 objectives: 2 event objectives and 1 objective related to each decision option.  
 The result value of each objective can be combined with a logical bit operator, to get result values for each combination of succeeded objectives.
