@@ -34,7 +34,7 @@ All events should use a specified queue table. That is e.g. useful for one semi-
 
 Additionally the activation count works with a queue only. The count needs a queue entry. If the event has a limit of 1 and has an activation count of 1 and is done, it will be ignored in event functions.
 
-Otherwise if the limit is higher than 1, an activation time reset will be performed, to put it to the top position of the queue.
+Otherwise if the limit is higher than 1 in this case, an activation time reset will be performed, to put it to the top position of the queue.
 
 ## Probability
 
