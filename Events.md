@@ -21,7 +21,7 @@ Functions:
 
 All activation functions can be combined with a probabilty function.
 
-Note: The selected pool of events for a random selection is a precondition, because the selection does not use all events randomly. But the game should seperate different event types in pools. The article ignores that to distinguish between random / semi-random events.
+Note: The selected pool of events for a random selection is a precondition which is a condition for a semi-random function, because the selection does not use all events randomly. But the game should seperate different event types in pools. The article ignores the little inaccuracy, to distinguish between random / semi-random events.
 
 ### Activation count and limit
 
