@@ -73,8 +73,11 @@ Additionally an one or more objectives can be linked to a single event decision.
 
 An event can be a precondition for other events. If the event contains decisions and/or objectives the event will create a result value.
 
-E.g. if the game has 4 objectives, 2 event objectives and 1 objective related to each decision option.  
-The result value of each objectives can be combined with a bit operator, to get result values for each combination of succeeded objectives.
+### Example: Event with objectives and two decisions
 
-- E.g. 1 & 4 = result value for objective 1 and 4 -> next event A
-- E.g. 1 & 2 & 3 & 4 = result value for objective 1 and 4 -> next event B
+An event has 4 objectives: 2 event objectives and 1 objective related to each decision option.  
+The result value of each objective can be combined with a logical bit operator, to get result values for each combination of succeeded objectives.
+
+Result value preconditions for next events:
+- 1 & 2 & 4 = result value for objective 1, 2 (event) and 4 (2nd decision) -> next event A
+- E.g. 1 & 2 & 3 = result value for objective 1, 2 (event) and 3 (1st decision) -> next event B
