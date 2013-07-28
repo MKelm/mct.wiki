@@ -13,7 +13,7 @@ Examples:
 Types:
 - fixed, in relation to preconditions
 - randomly, from a large pool of events without preconditions
-- semi-random
+- semi-randomly
   - randomly from a large pool of events
   - with a fixed precondition, e.g. a range of years
 
@@ -24,3 +24,44 @@ All activation types can be combined with a probabilty function.
 A probability function can use one or more dices like the [20d](http://en.wikipedia.org/wiki/Twenty-sided_polyhedral_die#Non-cubic) to dice the probability.
 [Here](http://upload.wikimedia.org/wikipedia/commons/6/6a/Wahrscheinlichkeit_W6.png) is the diagram of the probability for one to five 6d dices.
 The can have a one or more fixed target values or a range of target values.
+
+## Story elements
+
+Story elements should be combined with an event, to make them available in game.
+All aspects of an event are well designed to use them with a story element.
+
+### Example: Semi-random story element event with probability
+"The President of the Hubakas made a holiday trip with you and you got some nice impressions of the Bakalands."
+
+This story element can be one of 500 (pool) elements for the planet Urks. The fixed precondition is planet=urks. And the selection method was randomly. 
+
+Aditionally a probability function will be used (20d, 1 dice, 1 roll) with the target values 8,10,12.
+You can try to get the target values by yourself [here](http://www.roll-dice-online.com) :)
+
+### Example: Semi-random story element event with effect
+
+"A big hardware / telephone software on planet Urks made a deal with the President of the Hubakas to make research in this field more attractive.  
+Effect: - 20% Research costs"
+
+This story element can be one of 500 (pool) elements for the planet Urks. The preconditions is planet=urks. And the selection method was randomly.
+
+Addtionally the event has an effect on the research costs for hardware / telephone.
+
+## Effects
+
+All types of events can have effects on different game elements, like:
+- research costs
+- production costs
+- stability values
+- though control related values
+
+You can combine more than one event effect to a mix of effects.
+
+## Decisions
+
+Events can be combined with decisions. Each decision can have another effect or mix of effects.
+
+## Objectives
+
+All types of events can be linked to one or more objectives. If you know the term "quest", it's the same.
+
