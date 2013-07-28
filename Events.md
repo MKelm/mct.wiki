@@ -59,7 +59,7 @@ You can combine more than one event effect to a mix of effects.
 
 ## Decisions
 
-Events can be combined with decisions. Each decision can have another effect or mix of effects.
+Events can be combined with decisions. Each decision can have another effect or a mix of effects.
 
 ## Objectives
 
