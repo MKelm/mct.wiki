@@ -14,12 +14,14 @@ The connections between planets are limited. A planet can have maximal three tra
 - Earth (1 race) / Anuka
 - Silius
 - Almera
-- Nasatan
+- Nasat
 - Omeru
 - Lagi
 - Torena
 - Kopendu
 - Orgina
+
+[Add your own planet ideas ...](https://github.com/MKelm/mct/issues/29)
 
 ## Races
 
@@ -30,3 +32,5 @@ If a race has an important relation to a planet, the race can have a planet conn
 - Humans (Earth/Anuka)
 - Siluaners (Silius)
 - Tangmids
+
+[Add your own race ideas ...](https://github.com/MKelm/mct/issues/28)
