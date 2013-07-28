@@ -7,6 +7,7 @@ Examples:
 - location
 - point value(s)
 - other object.value conditions
+- another event / event result
 
 ## Activation
 
@@ -66,4 +67,14 @@ Events can be combined with decisions. Each decision can have another effect or 
 ## Objectives
 
 All types of events can be linked to one or more objectives. If you know the term "quest", it's the same.
+Additionally an one or more objectives can be linked to a single event decision.
 
+## Results
+
+An event can be a precondition for other events. If the event contains decisions and/or objectives the event will create a result value.
+
+E.g. if the game has 4 objectives, 2 event objectives and 1 objective related to each decision option.  
+The result value of each objectives can be combined with a bit operator, to get result values for each combination of succeeded objectives.
+
+- E.g. 1 & 4 = result value for objective 1 and 4 -> next event A
+- E.g. 1 & 2 & 3 & 4 = result value for objective 1 and 4 -> next event B
