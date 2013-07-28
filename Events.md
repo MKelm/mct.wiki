@@ -10,16 +10,16 @@ Examples:
 
 ## Activation
 
-Types:
+Functions:
 - fixed, in relation to preconditions
 - randomly, from a large pool of events without preconditions
 - semi-randomly
   - randomly from a large pool of events
   - with a fixed precondition, e.g. a range of years
 
-All activation types can be combined with a probabilty function.
+All activation functions can be combined with a probabilty function.
 
-Note: The selected pool of events for a random selection is a precondition in fact, but this article ignores that.
+Note: The selected pool of events for a random selection is a precondition, because the selection does not use all events randomly. But the game should seperate different event types in pools.
 
 ## Probability
 
