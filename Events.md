@@ -2,7 +2,6 @@ This page is about events.
 
 ## Preconditions
 
-Events can have preconditions or not.  
 Examples:
 - time
 - location
