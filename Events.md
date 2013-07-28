@@ -80,4 +80,4 @@ The result value of each objective can be combined with a logical bit operator, 
 
 Result value preconditions for next events:
 - 1 & 2 & 4 = result value for objective 1, 2 (event) and 4 (2nd decision) -> next event A
-- E.g. 1 & 2 & 3 = result value for objective 1, 2 (event) and 3 (1st decision) -> next event B
+- 1 & 2 & 3 = result value for objective 1, 2 (event) and 3 (1st decision) -> next event B
