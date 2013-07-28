@@ -30,7 +30,7 @@ E.g. a one time event has a limit=1.
 
 ## Queue
 
-All events should use a specified queue table. That is e.g. useful for one semi-random event which will be calculated for the year 25 in the year 10 (range year 10-50). The event will get an activation time for year 25. And the queue can be used like a "quest log" for visible events in display functions, you maybe know it from an RPG game. 
+All events should use a specified queue table. That is e.g. useful for one semi-random event which will be calculated for the year 25 in the year 10 (range year 10-50). The event will get an activation time for year 25. And the queue can be used like for a log of visible events in display functions.
 
 Additionally the activation count works with a queue only. The count needs a queue entry. If the event has a limit of 1 and has an activation count of 1 and is done, it will be ignored in event functions.
 
