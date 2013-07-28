@@ -6,6 +6,7 @@ Examples:
 - time
 - location
 - point value(s)
+- other object / value conditions
 
 ## Activation
 
