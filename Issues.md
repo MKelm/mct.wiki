@@ -16,6 +16,8 @@ But if you want to reduce the probability for a duplicate, you can perform sever
 
 The probability to find a duplicate of your issue idea in closed issues by using filters is much higher and more easy than to search in all existing issues.
 
+Or search for issue titles with one or more word you want to use in the newest, open issues. Maybe another open issue is about the same topic.
+
 ## References
 If you want to refer to another issue, simply paste the URL of the issue inside the new issue. A link in each issue will be generated.
 
