@@ -25,7 +25,7 @@ You can set one or more labels for an issue:
 - extensions: Issue extends an existing game content / idea mainly
 - idea: Issue contains a completely new idea
 - announcement: Issue about something important happened 
-- bug: Issue about a error in the game or in a concept
+- bug: Issue about an error in the game or in a concept
 - duplicate: Issue exists already, e.g. with a slightly different wording
 - enhancement: Issue enhances some aspects of an existing idea / issue mainly
 - invalid: Issue can not be implemented in the game or in a concept, because it has e.g. a bug
