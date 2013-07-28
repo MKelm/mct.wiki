@@ -13,10 +13,11 @@ Examples:
 
 Functions:
 - fixed, in relation to preconditions
-- randomly, from a large pool of events without preconditions
+- randomly
+  - from a large pool of events without preconditions
 - semi-randomly
-  - randomly from a large pool of events
-  - with a fixed precondition, e.g. a range of years
+  - randomly from a large pool of events, with a fixed precondition, e.g. a year/quarter
+  - one event with a random precondition value, like a random year/quarter in the year 10-50
 
 All activation functions can be combined with a probabilty function.
 
