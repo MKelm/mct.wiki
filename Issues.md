@@ -30,7 +30,7 @@ You can set one or more labels for an issue:
 - enhancement: Issue enhances some aspects of an existing idea / issue mainly
 - invalid: Issue can not be implemented in the game or in a concept, because it has e.g. a bug
 - question: Issue contains a question e.g. about a game aspect
-- wontfix: Issue related to a bug which is not important, because e.g. an existing development process will make the issue obsolete
+- wontfix: Issue related to a bug which is not important, because e.g. a development in the future will make the issue obsolete
 
 ## Assignments
 
