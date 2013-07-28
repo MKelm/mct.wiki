@@ -19,6 +19,8 @@ Types:
 
 All activation types can be combined with a probabilty function.
 
+Note: The selected pool of events for a random selection is a precondition in fact, but this article ignores that.
+
 ## Probability
 
 A probability function can use one or more dices like the [20d](http://en.wikipedia.org/wiki/Twenty-sided_polyhedral_die#Non-cubic) to dice the probability.
