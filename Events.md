@@ -90,6 +90,8 @@ Additionally all effects can have a maximal effect time / run time.
 Effects will be realized by using:
 - action definitions (using an action dispatcher)
 
+Note: It works like, you can define files for custom actions and give them a handle in a special definition file and a special handle for each action (function), after that you can set an event effect definition with the action set handle and the action handle and further parameters.
+
 ## Decisions
 
 Events can be combined with decisions. Each decision can have another effect or a mix of effects.
