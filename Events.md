@@ -28,19 +28,23 @@ Note: The selected pool of events for a random selection is a precondition which
 All events have an activation count and you can define a limit for activation.
 E.g. a one time event has a limit=1.
 
-## Queue
+### Activation time
 
-All events should use a specified queue table. That is e.g. useful for one semi-random event which will be calculated for the year 25 in the year 10 (range year 10-50). The event will get an activation time for year 25. And the queue can be used like for a log of visible events in display functions.
-
-Additionally the activation count works with a queue only. The count needs a queue entry. If the event has a limit of 1 and has an activation count of 1 and is done, it will be ignored in event functions.
-
-Otherwise if the limit is higher than 1 in this case, an activation time reset will be performed, to put it back to the top position of the queue.
+If an event contains a time precondition it will be used as activation time. Otherwise the current time will be used to log the activation time of the event.
 
 ## Probability
 
 A probability function can use one or more dices like the [20d](http://en.wikipedia.org/wiki/Twenty-sided_polyhedral_die#Non-cubic) to dice the probability.
 [Here](http://upload.wikimedia.org/wikipedia/commons/6/6a/Wahrscheinlichkeit_W6.png) is the diagram of the probability for one to five 6d dices.
 You can define one or more fixed target values or a range of target values a probability function.
+
+## Queue
+
+All events need a specified queue table. That is e.g. useful for one semi-random event which will be calculated for the year 25 in the year 10 (range year 10-50). The event will get the activation time for year 25. All activated, logged events can be used in display functions for "event log views".
+
+Additionally the activation count needs to be stored in the queue. If the event has a limit of 1 and has an activation count of 1 and is done, it will be ignored in event functions.
+
+Otherwise if the limit is higher than 1 in this case, an activation time reset will be performed, to put it back to the top position of the queue.
 
 ## Story elements
 
