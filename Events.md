@@ -76,8 +76,8 @@ All types of events can have effects on different game elements, like:
 - stability values
 - though control related values
 
-You can combine more than one event effect to a mix of effects.
-Additionally all effects should have a maximal effect time / run time.
+You can combine more than one event effect to a mix of effects.  
+Additionally all effects can have a maximal effect time / run time.
 
 ## Decisions
 
