@@ -28,9 +28,13 @@ Note: The selected pool of events for a random selection is a precondition which
 All events have an activation count and you can define a limit for activation.
 E.g. a one time event has a limit=1.
 
+Event preconditions can be added for each activation count. Otherwise the last set of preconditions in relation to the current activation count will be used.
+
 ### Activation time
 
 If an event contains a time precondition it will be used as activation time. Otherwise the current time will be used to log the activation time of the event.
+
+If the event has a activation limit greater than 1 a timeToIgnore value, which will be used to calculate the new activation time. If the event has a time precondition the timeToIgnore will be used as minimum time here.
 
 ## Probability
 
