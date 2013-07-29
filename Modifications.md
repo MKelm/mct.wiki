@@ -51,6 +51,7 @@ The numeric values define a structure with main groups and more and more sub-gro
 - 2.1 First technology category text
 - 2.x further technology category text
 - 2.1.1 first technology sub-category text
+- 2.1.x further technology sub-category text
 - 3 Planet text (That needs an overhaul, earth has two language versions, but maybe we can put them into a planet name list, with optional translations, to reduce the footprint of language text files on large planet name lists, most planet names are fictive and do not need a translation)
 - 9 Event text
 
