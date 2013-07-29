@@ -33,9 +33,26 @@ Each text style in the JSON-object has an alpha numeric key with an array contai
 
 You can change existing game languages and you can add new languages by using JSON-Files in the [lib/display/txt/lngs](https://github.com/MKelm/mct/tree/master/lib/display/txt/lngs) folder.
 
-A [language file](https://github.com/MKelm/mct/blob/master/lib/display/txt/lngs/en-US.json) has a name containing the language in two lower-case characters and the region in two upper-case characters. Each language file contains a JSON object with language text keys which contain a "lt" prefix and five digits. The text values are string values.
+A [language file](https://github.com/MKelm/mct/blob/master/lib/display/txt/lngs/en-US.json) has a name containing the language in two lower-case characters and the region in two upper-case characters. Each language file contains a JSON object with language text keys which contain a "lt" prefix and numeric values divided by dots, read more about it below. The text values are string values.
 
 You have to use the same language text keys in every language file. If you want to enable another or a new language file, go to the display file [init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js) and change current language file in the related getJSON call to your selected file name.
+
+### Language text keys
+
+A language text key contains a "lt." prefix and numeric values divided by dots, e.g. "lt.0.0.0"
+
+The numeric values define a structure with main groups and more and more sub-groups.
+
+**Current main/sub groups**
+- 1 Generic screen text
+- 1.1 Menu scene
+- 1.x further scene text sub-groups
+- 2 Technology text
+- 2.1 First technology category text
+- 2.x further technology category text
+- 2.1.1 first technology sub-category text
+- 3 Planet text (That needs an overhaul, earth has two language versions, but maybe we can put them into a planet name list, with optional translations, to reduce the footprint of language text files on large planet name lists, most planet names are fictive and do not need a translation)
+- 9 Event text
 
 ## Change / add company names
 
