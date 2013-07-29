@@ -1,14 +1,14 @@
 First read the notes for [license usage](https://github.com/MKelm/mct/wiki/License) about sound files, if you want to add background music to the game.
 
+Add issues if you have further theme, creation tool or listen feature ideas.
+
 ## Theme
 
-The theme for background music is space, consciousness mainly. If you have further ideas, add an issue about them.
+The theme for background music is space, consciousness mainly.
 
 The first music [track](http://www.audiotool.com/track/orbit_awakening) fits exactly into this theme.
 
 ## Create
-
-Add issues if you have further ideas about creation tools.
 
 ### Audiotool
 
@@ -20,8 +20,6 @@ So if you want to make your own music, you can use this tool if you want, it is 
 You can distribute music files with a Creative Commons license there, which will be compatible for MCT background music.
 
 ## Listen
-
-Add issues if you have further ideas about listen features.
 
 ### Audio player
 
