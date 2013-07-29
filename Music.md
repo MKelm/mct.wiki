@@ -21,6 +21,8 @@ You can distribute music files with a Creative Commons license there, which will
 
 ## Listen
 
+Add issues if you have further ideas about listen features.
+
 ### Audio player
 
 The game contains a HTML5 audio tag, which will play a single audio file with autostart and loop, currently.
