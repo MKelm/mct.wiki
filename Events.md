@@ -81,10 +81,14 @@ All types of events can have effects on different game elements, like:
 - production costs
 - stability values
 - though control related values
-- custom actions (using an action dispatcher)
 
 You can combine more than one event effect to a mix of effects.  
 Additionally all effects can have a maximal effect time / run time.
+
+### Actions
+
+Effects will be performed by using:
+- action definitions (using an action dispatcher)
 
 ## Decisions
 
