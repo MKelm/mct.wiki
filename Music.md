@@ -15,7 +15,7 @@ The first music [track](http://www.audiotool.com/track/orbit_awakening) fits exa
 The first paragraph is about the software [audiotool](http://www.audiotool.com).  
 MKelm's person background is, he worked together with the audiotool team 5 years ago.
 
-So if you want to make your own music, you can use this tool if you want, it is an free online tool with a very intuitive flash interface.
+If you want to make your own music, you can use this tool if you want, it is an free online tool with a very intuitive flash interface.
 
 You can distribute music files with a Creative Commons license there, which will be compatible for MCT background music.
 
