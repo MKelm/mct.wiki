@@ -16,7 +16,7 @@ Or you can monitoring the Frames performance or the memory usage in the "Timelin
 
 The developer tools offer a very powerful, in-depth tool for profiling too. Go to the "Profiles" tab to record CPU or memory heap profiles with usage statistics for every function / element.
 
-If you click on a javascript file in the HTML document inside the "Elements" tab, you will get a source editor in the "Sources" tab. You can edit and save the files for temporary changes to test. Note: A reload or manual refresh of the application content will reset the changes to the hard drive version. So you have to trigger changed functionality be an in-game control/action or a special key event.
+If you click on a javascript file in the HTML document inside the "Elements" tab, you will get a source editor in the "Sources" tab. You can edit and save the files for temporary changes to test. Note: A reload or manual refresh of the application content will reset the changes to the hard drive version. So you have to trigger the changed functionality be an in-game control/action or a special key event.
 
 Another idea is to make the game modification and balancing process more easy by adding a special game related [developer tool](https://github.com/MKelm/mct/issues/34).
 
