@@ -79,6 +79,7 @@ All types of events can have effects on different game elements, like:
 - production costs
 - stability values
 - though control related values
+- custom actions (using an action dispatcher)
 
 You can combine more than one event effect to a mix of effects.  
 Additionally all effects can have a maximal effect time / run time.
@@ -96,7 +97,9 @@ Objectives can have a time limit.
 
 ## Results
 
-An event can be a precondition for other events. If the event contains decisions and/or objectives the event will create a result value. The result value can be an additional precondition for one or more next events.
+An event can be a precondition for other events. If the event contains decisions and/or objectives the event will create a result value. The result value can be an additional precondition for one or more next events and for one effect or a mix of effects.
+
+
 
 ### Example: Event with objectives and decisions
 
@@ -104,5 +107,5 @@ An event has 4 objectives: 2 main objectives and 1 sub objective related to each
 The result value of each objective can be combined with a logical bit operator, to get result values for each combination of succeeded objectives.
 
 Result value preconditions for next events:
-- 1 & 2 & 4 = result value for objective 1, 2 (event) and 4 (2nd decision) -> next event A
-- 1 & 2 & 3 = result value for objective 1, 2 (event) and 3 (1st decision) -> next event B
+- 1 & 2 & 4 = result value for objective 1, 2 (event) and 4 (2nd decision) -> next event A / effect mix A
+- 1 & 2 & 3 = result value for objective 1, 2 (event) and 3 (1st decision) -> next event B / effect mix B
