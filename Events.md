@@ -87,7 +87,7 @@ Additionally all effects can have a maximal effect time / run time.
 
 ### Actions
 
-Effects will be performed by using:
+Effects will be realized by using:
 - action definitions (using an action dispatcher)
 
 ## Decisions
