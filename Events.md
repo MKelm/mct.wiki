@@ -77,6 +77,7 @@ All types of events can have effects on different game elements, like:
 - though control related values
 
 You can combine more than one event effect to a mix of effects.
+Additionally all effects should have a maximal effect time / run time.
 
 ## Decisions
 
@@ -86,6 +87,8 @@ Events can be combined with decisions. Each decision can have another effect or 
 
 All types of events can be linked to one or more objectives. If you know the term "quest", it's the same.
 Additionally an one or more objectives can be linked to a single event decision.
+
+Objectives can have a time limit.
 
 ## Results
 
