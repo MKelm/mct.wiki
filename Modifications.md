@@ -2,7 +2,7 @@ This article contains information about details how to change different parts of
 
 Look into the [logic article](https://github.com/MKelm/mct/wiki/Logic) to get an overview about the the game logic.
 
-## Access to developer tools
+## Developer tools
 
 node-webkit contains developer tools, which contain e.g. a console for log messages or a tab for ressources, like the Web SQL Database.
 
@@ -15,6 +15,8 @@ You can write debugging console log messages by using *console.log(variables)* i
 Or you can monitoring the Frames performance or the memory usage in the "Timeline" tab.
 
 The developer tools offer a very powerful, in-depth tool for profiling too. Go to the "Profiles" tab to record to collect CPU or memory heap profiles.
+
+Another idea is to make the game modification and balancing process more easy by adding a special game related [developer tool](https://github.com/MKelm/mct/issues/34).
 
 ## Change text styles
 
