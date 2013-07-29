@@ -57,8 +57,8 @@ You have to add more changes into the display logic, to rearrange the elements o
 Maybe the game will get a real layout manager in future to fix this problem.
 
 
-## Change / add scene popups
+## Change / add scene windiows
 
-You can change or add scene popups. Popups contains primitive layers with a background color and an optional border. You can set layer titles and menus with interaction buttons at different positions. To combine different layers in one popup you can use special popup functions. The current aim is to add more content elements for a popup by using more JSON configuration properties.
+You can change or add scene windows. Windows contains primitive layers with a background color and an optional border. You can set layer titles and menus with interaction buttons at different positions. To combine different layers in one popup you can use special window functions. The current aim is to add more content elements for a window by using more JSON configuration properties.
 
-Look here for the [current logic](https://github.com/MKelm/mct/blob/master/lib/display/popup.js) of the popup builder and the available [JSON configuration](https://github.com/MKelm/mct/blob/master/lib/display/popups/planetCompanies.json).
+Look here for the [current logic](https://github.com/MKelm/mct/blob/master/lib/display/window.js) of the window builder and the available [JSON configuration](https://github.com/MKelm/mct/blob/master/lib/display/scenes/planet/windows/companies.json).
