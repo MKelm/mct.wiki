@@ -1,5 +1,7 @@
 This page is about events.
 
+The event handler function will use a fixed interval for each time unit and make the randomness by using the activation types / queue.
+
 ## Preconditions
 
 Examples:
