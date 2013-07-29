@@ -14,7 +14,7 @@ You can write debugging console log messages by using *console.log(variables)* i
 
 Or you can monitoring the Frames performance or the memory usage in the "Timeline" tab.
 
-The developer tools offer a very powerful, in-depth tool for profiling too. Go to the "Profiles" tab to record CPU or memory heap profiles.
+The developer tools offer a very powerful, in-depth tool for profiling too. Go to the "Profiles" tab to record CPU or memory heap profiles with usage statistics for every function / element.
 
 Another idea is to make the game modification and balancing process more easy by adding a special game related [developer tool](https://github.com/MKelm/mct/issues/34).
 
