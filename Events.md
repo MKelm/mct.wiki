@@ -16,14 +16,14 @@ Examples:
 Functions:
 - fixed, in relation to preconditions
 - randomly
-  - from a large pool of events without preconditions
+  - from a large list of events without preconditions
 - semi-randomly
-  - randomly from a large pool of events, with a fixed precondition, e.g. a year/quarter
+  - randomly from a large list of events, with a fixed precondition, e.g. a year/quarter
   - or one event with a random precondition value, like a random year/quarter in the year 10-50
 
 All activation functions can be combined with a probabilty function.
 
-Note: The selected pool of events for a random selection is a precondition which is a condition for a semi-random function, because the selection does not use all events randomly. But the game should seperate different event types in pools. The article ignores the little inaccuracy, to distinguish between random / semi-random events.
+Note: The selected list of events for a random selection is a precondition which is a condition for a semi-random function, because the selection does not use all events randomly. But the game should seperate different event types in lists. The article ignores the little inaccuracy, to distinguish between random / semi-random events.
 
 ### Activation count and limit
 
@@ -60,7 +60,7 @@ All aspects of an event are well designed to use them with a story element.
 ### Example: Semi-random story element event with probability
 "The President of the Hubakas made a holiday trip with you and you got some nice impressions of the Bakalands."
 
-This story element can be one of 500 (pool) elements for the planet Urks. The fixed precondition is planet=urks. And the selection method was randomly. 
+This story element can be one of 500 (list) elements for the planet Urks. The fixed precondition is planet=urks. And the selection method was randomly. 
 
 Aditionally a probability function will be used (20d, 1 dice, 1 roll) with the target values 8,10,12.
 You can try to get the target values by yourself [here](http://www.roll-dice-online.com) :)
@@ -70,7 +70,7 @@ You can try to get the target values by yourself [here](http://www.roll-dice-onl
 "A big hardware / telephone software on planet Urks made a deal with the President of the Hubakas to make research in this field more attractive.  
 Effect: - 20% Research costs"
 
-This story element can be one of 500 (pool) elements for the planet Urks. The preconditions is planet=urks. And the selection method was randomly.
+This story element can be one of 500 (list) elements for the planet Urks. The preconditions is planet=urks. And the selection method was randomly.
 
 Addtionally the event has an effect on the research costs for hardware / telephone.
 
@@ -107,8 +107,6 @@ Objectives can have a time limit.
 
 An event can be a precondition for other events. If the event contains decisions and/or objectives the event will create a result value. The result value can be an additional precondition for one or more next events and for one effect or a mix of effects.
 
-
-
 ### Example: Event with objectives and decisions
 
 An event has 4 objectives: 2 main objectives and 1 sub objective related to each decision option.  
@@ -117,3 +115,10 @@ The result value of each objective can be combined with a logical bit operator, 
 Result value preconditions for next events:
 - 1 & 2 & 4 = result value for objective 1, 2 (event) and 4 (2nd decision) -> next event A / effect mix A
 - 1 & 2 & 3 = result value for objective 1, 2 (event) and 3 (1st decision) -> next event B / effect mix B
+
+## Lists
+
+Event lists should be located in JSON definition files. They can have a global activation / precondition definition if they should be semi-randomly activated. A pool without a global precondition definition contains random events.
+
+Alternatively all events in a list can have custom activation / precondition definitions, to make them more unique. Of course a mix of a global activation / precondition definition and is possible, but if both definition locations have one or more same types of definition statements, the event related statements will overwrite the global statements.
+
