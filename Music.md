@@ -23,7 +23,7 @@ You can distribute music files with a Creative Commons license there, which will
 
 ### Audio player
 
-The game contains a HTML5 audio tag, which will play a single audio file with autostart and loop, currently.
+The game contains a HTML5 audio tag including the default player, which will play a single audio file with autostart and loop, currently.
 
 You will see the player at the start of the game for round about 7,5 seconds. You can make it visible again by moving the mouse in the lower right corner.
 
