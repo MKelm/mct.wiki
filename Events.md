@@ -28,7 +28,7 @@ Note: The selected pool of events for a random selection is a precondition which
 All events have an activation count and you can define a limit for activation.
 E.g. a one time event has a limit=1.
 
-Event preconditions can be added for each activation count. Otherwise the last set of preconditions in relation to the current activation count will be used.
+Event preconditions can be added for one or more activation counts. If a precondition definition for a certain count value is missing, the last set of preconditions in relation to the current activation count will be used.
 
 ### Activation time
 
