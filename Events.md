@@ -122,3 +122,4 @@ Event lists should be located in JSON definition files. They can have a global a
 
 Alternatively all events in a list can have custom activation / precondition definitions, to make them more unique. Of course a mix of a global activation / precondition definition and is possible, but if both definition locations have one or more same types of definition statements, the event related statements will overwrite the global statements.
 
+Lists allows to use a general event list in scenario / sandbox mode and to extend it by using different references to further event list definition files. Global preconditions for sub-event lists are useful e.g. to extend the general event list with an event list for a specific planet, if it gets available in game.
