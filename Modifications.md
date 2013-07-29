@@ -2,6 +2,20 @@ This article contains information about details how to change different parts of
 
 Look into the [logic article](https://github.com/MKelm/mct/wiki/Logic) to get an overview about the the game logic.
 
+## Access to developer tools
+
+node-webkit contains developer tools, which contain e.g. a console for log messages or a tab for ressources, like the Web SQL Database.
+
+You have to change the package.json file in the project root folder, and set fullscreen to false and toolbar to true. You will get a window with the minimum screen size from the package.json file.
+
+Click on the wheel in the upper right corner to open developer tools.
+
+You can write debugging console log messages by using *console.log(variables)* in the javascript source.
+
+Or you can monitoring the Frames performance or the memory usage in the "Timeline" tab.
+
+The developer tools offer a very powerful, in-depth tool for profiling too. Go to the "Profiles" tab to record to collect CPU or memory heap profiles.
+
 ## Change text styles
 
 You can change all pixi.js text elements by using the [styles.json](https://github.com/MKelm/mct/blob/master/lib/display/txt/styles.json) file from [lib/display/txt](https://github.com/MKelm/mct/tree/master/lib/display/txt).
