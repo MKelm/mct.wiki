@@ -29,4 +29,4 @@ You will see the player at the start of the game for round about 7,5 seconds. Yo
 
 The player offers some control elements for the current background music file.
 
-Todo: The player should get a javascript logic to play a playlist of background music.
+Todo: The player should get a javascript logic to play a playlist.
