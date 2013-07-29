@@ -86,7 +86,7 @@ Events can be combined with decisions. Each decision can have another effect or 
 ## Objectives
 
 All types of events can be linked to one or more objectives. If you know the term "quest", it's the same.
-Additionally an one or more objectives can be linked to a single event decision.
+Additionally one or more objectives can be linked to a single event decision.
 
 Objectives can have a time limit.
 
