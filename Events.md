@@ -34,7 +34,7 @@ Event preconditions can be added for one or more activation counts. If a precond
 
 If an event contains a time precondition it will be used as activation time. Otherwise the current time will be used to log the activation time of the event.
 
-If the event has a activation limit greater than 1 a timeToIgnore value, which will be used to calculate the new activation time. If the event has a time precondition the timeToIgnore will be used as minimum time here.
+If the event has a activation limit greater than 1 a optional timeToIgnore value can be used to calculate the new activation time. If the event has a time precondition the timeToIgnore will be used as minimum time here, if possible.
 
 ## Probability
 
