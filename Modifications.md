@@ -2,6 +2,15 @@ This article contains information about details how to change different parts of
 
 Look into the [logic article](https://github.com/MKelm/mct/wiki/Logic) to get an overview about the the game logic.
 
+## Editor settings
+
+If you want to add / edit files please use these editor settings:
+- indent two spaces
+- indent type spaces (not TAB)
+- max. line length round about 100 chars
+- break line type LF (Unix)!
+- charset UTF-8
+
 ## Developer tools
 
 node-webkit contains developer tools, which contain e.g. a console for log messages or a tab for ressources, like the Web SQL Database.
