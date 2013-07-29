@@ -87,7 +87,7 @@ Additionally all effects can have a maximal effect time / run time.
 
 ### Actions
 
-Effects will be realized by using:
+Effects can be realized by using:
 - action definitions (using an action dispatcher)
 
 Note: It works like, you can define files for custom actions and give them a handle in a special definition file and a special handle for each action (function), after that you can set an event effect definition with the action set handle and the action handle and further parameters.
