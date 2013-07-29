@@ -10,7 +10,7 @@ You have to change the package.json file in the project root folder, and set ful
 
 Click on the wheel in the upper right corner to open developer tools.
 
-You can write debugging console log messages by using *console.log(variables)* in the javascript source.
+You can write debugging console log messages by using *console.log(variables)* in the javascript source. The console is accessible by using the button in the lower left corner of the developer tools window.
 
 Or you can monitoring the Frames performance or the memory usage in the "Timeline" tab.
 
