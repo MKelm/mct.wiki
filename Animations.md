@@ -16,13 +16,11 @@ Note: In theory you can increase the complexity of tween animations furthermore 
 
 ## Advanced animations
 
-You can use *TWEEN* animations in combination with *SPINE* animations. That makes it possible to add/use complex skeleton animations. A Spine run-time is integrated in *pixi.js*. 
+You can use *TWEEN* animations ito add/use complex skeleton animations. A Spine run-time is integrated in *pixi.js*. You change and rotate positions with spine animations too, but it is much more easy to create and use them. But they have one side effect, the animations are static. But you can can combine them with tween animations to make them more dynamically.
 
 You have to [use the assets loader](https://github.com/mctteam/mct/blob/0669fac6c371a9a9c8847e8b200bdc6ce06f03f5/lib/display/init.js#L59) to load a spine animation json file and a related spine spritesheet atlas file. After that you can [create a *pixi.js* spine object](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L68) by using the animation json file.
 
 You can use spine objects in combination with tween functions to [add/run spine animations](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L22) while the tween is in progress. You should clear the spine animations queue in a tween loop before each redefinition of more animations and try to figure out, how many spine animation queue elements you need for each tween animation run.
-
-If you use simple point animations (position changes) with spine, you have a more limited, predefined set of animations in comparison to tween animations with animation logic. But you can reduce the logic complexity.
 
 Note: You should keep skeleton models as simple as possible to get the desired animation effect to reduce CPU usage.
 
