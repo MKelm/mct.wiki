@@ -14,7 +14,7 @@ The *TWEEN* object supports easing definitions too.
 
 ## Advanced animations
 
-You can use *TWEEN* animations in combination with *SPINE* animations. A Spine run-time is integrated in *pixi.js*. 
+You can use *TWEEN* animations in combination with *SPINE* animations. That makes it possible to add/use complex skeleton animations. A Spine run-time is integrated in *pixi.js*. 
 
 You have to [use the assets loader](https://github.com/mctteam/mct/blob/0669fac6c371a9a9c8847e8b200bdc6ce06f03f5/lib/display/init.js#L59) to load a spine animation json file and a related spine spritesheet atlas file. After that you can [create a *pixi.js* spine object](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L68) by using the animation json file.
 
