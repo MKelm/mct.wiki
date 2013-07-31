@@ -16,7 +16,7 @@ Note: In theory you can increase the complexity of tween animations furthermore 
 
 ## Advanced animations
 
-You can use *TWEEN* animations ito add/use complex skeleton animations. A Spine run-time is integrated in *pixi.js*. You change and rotate positions with spine animations too, but it is much more easy to create and use them. But they have one side effect, the animations are static. But you can can combine them with tween animations to make them more dynamically.
+You can use *spine* animations to add/use complex skeleton animations. A Spine run-time is integrated in *pixi.js*. You change and rotate positions with spine animations too, but it is much more easy to create and use them. But they have one side effect, the animations are static. But you can can combine them with *TWEEN* animations to make them more dynamically.
 
 You have to [use the assets loader](https://github.com/mctteam/mct/blob/0669fac6c371a9a9c8847e8b200bdc6ce06f03f5/lib/display/init.js#L59) to load a spine animation json file and a related spine spritesheet atlas file. After that you can [create a *pixi.js* spine object](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L68) by using the animation json file.
 
