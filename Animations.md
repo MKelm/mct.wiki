@@ -18,7 +18,7 @@ You can use *TWEEN* animations in combination with *SPINE* animations. A Spine r
 
 You have to [use the assets loader](https://github.com/mctteam/mct/blob/0669fac6c371a9a9c8847e8b200bdc6ce06f03f5/lib/display/init.js#L59) to load a spine animation json file and a related spine spritesheet atlas file. After that you can [create a *pixi.js* spine object](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L68) by using the animation json file.
 
-You can use spine objects in combination with tween functions to [add/run spine animations](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L22) while the tween is in progress. You should clear the queue in a tween loop and try to figure out, how many spine animation queue elements you need for each tween animation run.
+You can use spine objects in combination with tween functions to [add/run spine animations](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L22) while the tween is in progress. You should clear the spine animations queue in a tween loop before each redefinition of more animations and try to figure out, how many spine animation queue elements you need for each tween animation run.
 
 ### Creating/exporting spine animations
 
