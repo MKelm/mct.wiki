@@ -20,6 +20,8 @@ You have to [use the assets loader](https://github.com/mctteam/mct/blob/0669fac6
 
 You can use spine objects in combination with tween functions to [add/run spine animations](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L22) while the tween is in progress. You should clear the spine animations queue in a tween loop before each redefinition of more animations and try to figure out, how many spine animation queue elements you need for each tween animation run.
 
+Note: A *spine* animation needs more CPU calculations than a tween animation in general because it uses a more or less complex skeleton model with bones. You should keep skeleton models as simple as possible to get the desired animation effect.
+
 ### Creating/exporting spine animations
 
 To create spine animations you need the [*spine* software](http://esotericsoftware.com) by *esoteric software*. It is a 2D skeletal animation tool for games and there is enough documentation.
@@ -27,4 +29,3 @@ To create spine animations you need the [*spine* software](http://esotericsoftwa
 After you have created a *spine* project with animations you can use the export function in spine to export a json animation file with an atlas spritesheet export.
 
 pixi.js has some limitation in relation to sprite sheets. You can export all assets for the animation by creating the *atlas* file, but without stripping whitespaces and without rotation. You have to set *strip whitespaces x/y* in the spine export settings to no. It is better to create images without whitespaces directly to reduce the image size of spritesheet files! And you have to set *rotation* to no.
-
