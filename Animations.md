@@ -10,7 +10,7 @@ The delay for this feature does not work correctly, you should try to use setTim
 
 The *TWEEN* object supports easing definitions too.
 
-Note: In theory you can increase the complexity of tween animations furthermore to create more advanced animations, but you should read the next chapter for that to decrease the complexity of your implementations.
+Note: In theory you can increase the complexity of tween animations furthermore to create more advanced animations, but you should read the next chapter instead to decrease the complexity of your implementations.
 
 [More information ...](https://github.com/sole/tween.js)
 
