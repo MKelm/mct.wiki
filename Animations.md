@@ -22,9 +22,9 @@ You have to [use the assets loader](https://github.com/mctteam/mct/blob/0669fac6
 
 You can use spine objects in combination with tween functions to [add/run spine animations](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L22) while the tween is in progress. You should clear the spine animations queue in a tween loop before each redefinition of more animations and try to figure out, how many spine animation queue elements you need for each tween animation run.
 
-Note: A *spine* animation needs more CPU calculations than a tween animation in general if you use a more or less complex skeleton model with bones. You should keep skeleton models as simple as possible to get the desired animation effect.
+If you use simple point animations (position changes) with spine, you have a more limited, predefined set of animations in comparison to tween animations with animation logic. But you can reduce the logic complexity.
 
-If you use simple point animations (position changes) with spine, you have a more limited, predefined set of animations in comparison to tween animations with animation logic. But you can reduce the logic complexity. 
+Note: You should keep skeleton models as simple as possible to get the desired animation effect to reduce CPU usage.
 
 ### Creating/exporting spine animations
 
