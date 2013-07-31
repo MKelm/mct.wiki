@@ -81,6 +81,8 @@ If you do not like the scaled images in a high resolutions like 1600x1200, becau
 - change the path of the spritesheet.json in the [*mct.assetsToLoad*](https://github.com/MKelm/mct/blob/master/lib/display/init.js#L46) array to your "high" folder
 - start the game with your high resolution graphics!
 
+Note: It might be possible that some gfx of game objects have a higher resultion. The first example is the bird object, which uses animations. The gfx files for the animations have been designed to use them in the animation software. That needs images with a higher resolution, to use them well there. The later in game object uses a down-scale value to create a smaller object.
+
 ### Add widescreen support
 
 The game does not support widescreen resolutions currently. But this is a start:
