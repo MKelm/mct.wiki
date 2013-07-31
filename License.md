@@ -1,6 +1,6 @@
 Mass Control Tycoon game files are licensed unter the GPLv3. 
 The files should contain a license statement for [GPLv3](https://github.com/MKelm/mct/blob/master/LICENSE).
-In some files comments are not possible.
+In some files comments are not possible. More about GPLv3 in this [quick guide](http://www.gnu.org/licenses/quick-guide-gplv3.html).
 
 The node-webkit engine, jQuery, tween.js, pixi.js and the Google closure compiler use MIT licenses like [this](https://github.com/MKelm/mct/blob/master/bin/LICENSE) which are compatible with the GPLv3.
 External libraries with other licenses have to be compatible with the GPLv3.
