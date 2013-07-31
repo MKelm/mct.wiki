@@ -10,9 +10,9 @@ The delay feature in *TWEEN* objects does not work correctly, you should try to 
 
 The *TWEEN* object supports easing definitions too.
 
-Note: In theory you can increase the complexity of tween animations furthermore to create more advanced animations, but you should read the next chapter instead to decrease the complexity of your implementations.
+[More information, tween.js project page...](https://github.com/sole/tween.js)
 
-[More information ...](https://github.com/sole/tween.js)
+Note: In theory you can increase the complexity of tween animations furthermore to create more advanced animations, but you should read the next chapter instead to decrease the complexity of your implementations.
 
 ## Static animations
 
