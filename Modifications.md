@@ -51,19 +51,7 @@ If you want to change game content related translations look into lib/base folde
 ### General language text keys
 
 A language text key contains a "lt." prefix and numeric values divided by dots, e.g. "lt.0.0.0"
-
-The numeric values define a structure with main groups and more and more sub-groups.
-
-**Current main/sub groups**
-- 1 Generic screen text
-- 1.1 Menu scene
-- 1.x further scene text sub-groups
-- 2 Technology text
-- 2.1 First technology category text
-- 2.x further technology category text
-- 2.1.1 first technology sub-category text
-- 2.1.x further technology sub-category text
-- 9 Event text
+But you are free to use something like this "lt.titleMasterfunction1" too, if the handle describes the usage of the text well. The second solution might be preferred in future to improve the understanding of language text handles. Sound files use them too for references, like effects with "ef.handle".
 
 ## Change / add company names
 
