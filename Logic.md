@@ -1,7 +1,6 @@
 This article contains an overview about the general game logic. But there is no warranty that this article is up to date and complete. You should use it as an introduction into the game logic only, and look into the source code / documentation after that. The game logic is in an early stage ...
 
-**Logic demonstrations on YouTube**
-- [First game start logic with menu interaction](http://www.youtube.com/watch?v=ZzGPdUKbQHE)
+[Current demonstration video of running game logic](http://www.youtube.com/watch?v=i83NTBCtfwI)
 
 ## Launcher scripts
 
