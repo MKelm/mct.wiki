@@ -24,7 +24,7 @@ You can use spine objects in combination with tween functions to [add/run spine 
 
 Note: A *spine* animation needs more CPU calculations than a tween animation in general if you use a more or less complex skeleton model with bones. You should keep skeleton models as simple as possible to get the desired animation effect.
 
-If you use simple point animations (position changes) with spine, you have a more limited, predefined set of animations in comparison to tween animations with animation logic. But you can reduce the logic complexity with that a lot. 
+If you use simple point animations (position changes) with spine, you have a more limited, predefined set of animations in comparison to tween animations with animation logic. But you can reduce the logic complexity. 
 
 ### Creating/exporting spine animations
 
