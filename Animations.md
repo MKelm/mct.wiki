@@ -20,9 +20,9 @@ You can use *spine* animations to add/use static skeleton animations. A Spine ru
 
 You have to [use the assets loader](https://github.com/mctteam/mct/blob/0669fac6c371a9a9c8847e8b200bdc6ce06f03f5/lib/display/init.js#L59) to load a spine animation json file and a related spine spritesheet atlas file. After that you can [create a *pixi.js* spine object](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L68) by using the animation json file.
 
-You can use spine objects in combination with tween functions to [add/run spine animations](https://github.com/mctteam/mct/blob/34ab530aee55e63513c94a2d31c180a67d579bf1/lib/display/objects/bird.js#L22) while the tween is in progress. You should clear the spine animations queue in a tween loop before each redefinition of more animations and try to figure out, how many spine animation queue elements you need for each tween animation run.
+You can use spine objects in combination with tween functions to [add/run spine animations](https://github.com/mctteam/mct/blob/fcc5f7ae3d9f7cd1b05521f92b1287a6c463d1e6/lib/display/objects/bird.js#L32) while the tween is in progress.
 
-Note: You should keep skeleton models as simple as possible to get the desired animation effect to reduce CPU usage.
+Note: You should keep skeleton models as simple as possible to get the desired animation effect to reduce CPU usage for position change calculations.
 
 ### Creating/exporting spine animations
 
