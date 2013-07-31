@@ -30,4 +30,4 @@ To create spine animations you need the [*spine* software](http://esotericsoftwa
 
 After you have created a *spine* project with animations you can use the export function in spine to export a json animation file with an atlas spritesheet export.
 
-*pixi.js* has some limitations in relation to sprite sheets. You can export all assets for the animation by creating the *atlas* file, but without stripping whitespaces and without rotation. You have to set *strip whitespaces x/y* in the spine export settings to no. It is better to create images without whitespaces directly to reduce the image size of spritesheet files! And you have to set *rotation* to no.
+*pixi.js* has some limitations in relation to sprite sheets. You can export all assets for the animation by creating the *atlas* file, but without stripping whitespaces and without rotation. You have to set *strip whitespaces x/y* in the *atlas* export settings to no. It is better to create images without whitespaces directly to reduce the image size of spritesheet files! And you have to set *rotation* to no.
