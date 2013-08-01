@@ -11,7 +11,7 @@ Here is a concept of what you can use to change / add things in Mass Control Tyc
 - Text files for documentation / descriptions
 - Shell scripts if you want to add automatic processes
 - Useful tools binary or html/css/javascript files
-- [node.js modules](https://github.com/rogerwang/node-webkit/wiki/Using-Node-modules) by using the internal api or external modules
+- [node.js modules](https://github.com/rogerwang/node-webkit/wiki/Using-Node-modules) by using the internal node-webkit api or by loading external modules
   - more about [creating own node.js modules (C++ bindings)](https://github.com/mctteam/mct/issues/38)
 
 ## Editor settings
