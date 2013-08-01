@@ -2,6 +2,18 @@ This article contains information about details how to change different parts of
 
 Look into the [logic article](https://github.com/MKelm/mct/wiki/Logic) to get an overview about the the game logic.
 
+## What you can use
+
+Here is a concept of what you can use to change / add things in Mass Control Tycoon:
+- JavaScript logic for all logic related contents
+- JSON files for all types of definition files and data resources
+- HTML/CSS files if you want to add special DOM layers offering additional interfaces in front of the graphics renderer
+- Text files for documentation / descriptions
+- Shell scripts if you want to add automatic processes
+- Useful tools binary or html/css/javascript files
+- [node.js modules](https://github.com/rogerwang/node-webkit/wiki/Using-Node-modules) by using the internal api or external modules
+  - more about [creating own node.js modules (C++ bindings)](https://github.com/mctteam/mct/issues/38)
+
 ## Editor settings
 
 If you want to add / edit files please use these editor settings:
