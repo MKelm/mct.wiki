@@ -15,8 +15,8 @@ Here is a concept of what you should use to change / add things in Mass Control 
   - more about [creating own node.js modules (C++ bindings)](https://github.com/mctteam/mct/issues/38)
 
 Notes for using timers: 
-- use global.setTimeout instead of setTimeout to get a more accurate timer function!
-- save the interval id of setInterval / for clearInterval in mct.status.intervals[intervalName]
+- use *global.setTimeout* instead of *setTimeout* to get a more accurate timer function
+- save the interval id of *setInterval* / for *clearInterval* in *mct.status.intervals[intervalName]*
 - use *functionName.curry(parameters)* instead of *function() { functionName(parameters); }* to set a callback
 
 ## Editor settings
