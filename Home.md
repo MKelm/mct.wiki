@@ -18,7 +18,7 @@ List of free job positions in the MCT Team:
 
 MKelm is maintaining the concept/story development in the wiki, you can join this process by adding / commenting issues for the concept/story milestones. You should not edit wiki articles about the concept/story directly. New wiki articles and wiki changes are better for the later development process. Then you can help to develop algorithms and solutions for the game in the wiki or with issues too. So you do not need knowledge about specific languages or the engine/framework absolutely, to do this.
 
-If you want to participate in the wiki and in the issues you need an account only. GitHub.com allows to add comments/discussions inside the source code too. If you want to join the source code development or want to add graphics, sounds for the game library you need to fork the project into your own account. After you have changed/added something you can [make a pull request](https://github.com/mctteam/mct/issues/23#issuecomment-21747431) to the main repository, to get your contents into it. Please read the help topics on GitHub.com to get more information about it. More about the issues interface [here](https://github.com/MKelm/mct/wiki/Issues).
+If you want to participate in the wiki and in the issues you need an account only. GitHub.com allows to add comments/discussions inside the source code too. If you want to join the source code development or want to add graphics, sounds for the game library you need to fork the project into your own account. After you have changed/added something you can [make a pull request](https://github.com/mctteam/mct/issues/23#issuecomment-21747431) to the main repository, to get your contents into it. Please read the help topics on GitHub.com to get more information about it. More about the issues interface [here](https://github.com/MKelm/mct/wiki/Issues). If you participate the developing progress you will become a member in the [mctteam](https://github.com/mctteam?tab=members).
 
 If you have bigger problems to use forks and pull requests, you can download the game package via "Download ZIP" from the main page, but you will have to download all data every time, which will be much slower. Or you can use git too, to clone the repository only without a fork:
 - git clone https://github.com/mctteam/mct.git
@@ -27,8 +27,6 @@ After that you can update files in the mct folder at every time
 - git remote update
 
 If you want to submit your changes without a fork / pull request, use a online hoster to upload the changes and submit the link to an issue. Or use GitHub Gist to paste your code, if it not so much.
-
-If you participate the developing progress you will get a credit in the TEAM file and will become a member in the [mctteam](https://github.com/mctteam?tab=members). And you will be the copyright holder of your submission(s) of course. On a high amount of wiki / issue submissions it might be hard to determine copyright holders for certain ideas, because it is not clear at every time if every idea has been realized in the game. The TEAM file will contain contributors of important game ideas and a link to the wiki history and issues page as reference for more participants and possible copyright holders.
 
 It needs a lot of work to be done to generate a game with such a large future scope, so helping hands are always good to have here. A higher amount of contributors increases the game quality too. Or the playtime limit can be reduced as far as needed to make the game not to boring at the end, if the extension ideas go out.
 
