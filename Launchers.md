@@ -13,4 +13,4 @@ system type and you have to put it into the correct bin/[os-type] folder.
 [node-webkit Download](https://github.com/rogerwang/node-webkit#downloads)
 
 ### First and second tag release ###
-The node-webkit binary packages were removed after the second tag release. So the first and second release does not contain notes to download these packages manually. Instead the release notes contain a link to this article.
+The node-webkit binary packages were removed after the second tag release. So the first and second release does not contain notes to download these packages manually. Instead the release notes contain a link to this article. The releases archive on IndieDB still contains the binary packages in the first two tag releases.
