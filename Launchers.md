@@ -4,6 +4,8 @@ The game has four different launchers:
 - launch-mac32.sh = for Mac 32-bit systems (Version 10.7+)
 - launch-win32 = for Windows 32-bit systems (Windows NT family)
 
+(Naming: launch-[os-type])
+
 Important:  
 To launch the game you need the binary package of node-webkit for your
 system type and you have to put it into the correct bin/[os-type] folder.
