@@ -6,8 +6,11 @@ The game has four different launchers:
 
 Naming convention: launch-[os-type]
 
-Important:  
+===node-webkit dependency !!!===
 To launch the game you need the binary package of node-webkit for your
 system type and you have to put it into the correct bin/[os-type] folder.
 
 [node-webkit Download](https://github.com/rogerwang/node-webkit#downloads)
+
+===first and second tag release===
+The node-webkit binary packages were removed after the second tag release. So the first and second release does not contain notes to download these packages manually. Instead the release notes contain a link to this article.
