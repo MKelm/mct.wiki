@@ -84,40 +84,9 @@ If you want to change or add graphic assets be careful:
 - all graphic assets should be designed for a 1280x1024 screen resolution
 - the game will scale the assets in relation to this and the current screen resolution automatically
 - you have to add all graphic assets to a sprite sheet, [more about that](http://www.codeandweb.com/what-is-a-sprite-sheet)
-- if you do not want to use texture packer, you can use a [non-commercial tool](http://peepsquest.github.io/tutorials/creatingSpritesheets.html) too
-- add your new graphic assets by using *new PIXI.Sprite.fromFrame("framename.png");*
-- framename.png is the file name of the related asset in the [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json)
+- add your new graphic assets by using *new PIXI.Sprite.fromFrame("framename");*
+- framenam is the image name of the related asset in the gfx.atlas file
 
-### Make a high resolutions package
-
-If you do not like the scaled images in a high resolutions like 1600x1200, because the base resolution is 1280x1024, you can add a high resolution package:
-- you have to make all assets in a higher resolution optimized for 1600x1200
-- you can add a new sub-folder in ["gfx"](https://github.com/MKelm/mct/tree/master/lib/display/gfx) like "high"
-- add your graphics there and create a seperate [sprite_sheet.json](https://github.com/MKelm/mct/blob/master/lib/display/gfx/sprite_sheet.json) file in the "high" folder
-- the sprite sheet should include the high resolution images only
-- the file names of low resolution and high resolution versions must be the same
-- edit the [display/init.js](https://github.com/MKelm/mct/blob/master/lib/display/init.js#L32) and change the *mct.display.width* value and *mct.display.height* value to your destination resolution
-- change the path of the spritesheet.json in the [*mct.assetsToLoad*](https://github.com/MKelm/mct/blob/master/lib/display/init.js#L46) array to your "high" folder
-- start the game with your high resolution graphics!
-
-Note: It might be possible that some gfx of game objects have a higher resultion. The first example is the bird object, which uses animations. The gfx files for the animations have been designed to use them in the animation software. That needs images with a higher resolution, to use them well there. The later in game object uses a down-scale value to create a smaller object.
-
-### Add widescreen support
-
-The game does not support widescreen resolutions currently. But this is a start:
-1st: Change [*mct.display.height*]((https://github.com/MKelm/mct/blob/master/lib/display/init.js#L33) to 720
-
-That change will fix the screen width on widescreens, but after that not all screen elements at the top and bottom will be visible.
-
-You have to add more changes into the display logic, to rearrange the elements on a widescreen in a proper way, and to keep all elements in the visible area.
-
-Maybe the game will get a real layout manager in future to fix this problem.
-
-
-## Change / add scene windows
-
-You can change or add scene windows. Windows contains primitive layers with a background color and an optional border. You can set layer titles and menus with interaction buttons at different positions. To combine different layers in one popup you can use special window functions. The current aim is to add more content elements for a window by using more JSON configuration properties.
-
-Look here for the [current logic](https://github.com/MKelm/mct/blob/master/lib/display/window.js) of the window builder and the available [JSON configuration](https://github.com/MKelm/mct/blob/master/lib/display/scenes/planet/windows/companies.json).
-
-A good example on how to use window definitions inside the logic is located [here](https://github.com/mctteam/mct/blob/master/lib/display/scenes/planet.js#L72).
+Tools for spritesheets:
+- recommended [Spine](http://esotericsoftware.com/spine-download) (commercial) or [libgdx/TexturePacker](http://code.google.com/p/libgdx/wiki/TexturePacker) (free) with atlas file support
+- alternative [CodeNWeb TexturePacker](http://www.codeandweb.com/texturepacker) (commercial) or [peepsquest TexturePacker solution](http://peepsquest.github.io/tutorials/creatingSpritesheets.html) (free) with json file support
