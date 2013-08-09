@@ -7,10 +7,12 @@ Look into the [logic article](https://github.com/MKelm/mct/wiki/Logic) to get an
 Here is a concept of what you should use to change / add things in Mass Control Tycoon:
 - JavaScript logic for all logic related contents
 - JSON files for all types of definition files and data resources
+- PNG/XCF files for graphics
+- OGG files for music and effects
 - HTML/CSS files if you want to add special DOM layers offering additional interfaces in front of the graphics renderer
 - Text files for documentation / descriptions
 - Shell scripts if you want to add automatic processes
-- Useful tools binary or html/css/javascript files
+- Useful tools, binaries or html/css/javascript files
 - [using node.js modules](https://github.com/rogerwang/node-webkit/wiki/Using-Node-modules) by the internal node-webkit api or by external modules
   - more about [creating own node.js modules (C++ bindings)](https://github.com/mctteam/mct/issues/38)
 
