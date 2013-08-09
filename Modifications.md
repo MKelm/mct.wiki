@@ -90,3 +90,5 @@ If you want to change or add graphic assets be careful:
 Tools for spritesheets:
 - recommended [Spine](http://esotericsoftware.com/spine-download) (commercial) or [libgdx/TexturePacker](http://code.google.com/p/libgdx/wiki/TexturePacker) (free) with atlas file support
 - alternative [CodeNWeb TexturePacker](http://www.codeandweb.com/texturepacker) (commercial) or [peepsquest TexturePacker solution](http://peepsquest.github.io/tutorials/creatingSpritesheets.html) (free) with json file support
+
+Note: If you purchase Spine you can edit/create advanced animations too.
