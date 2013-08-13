@@ -1,10 +1,9 @@
-The (pre-)alpha versions of the game contains two surveys:
-- first for bugs
-- second for impressions
+The (pre-)alpha versions of the game contains three surveys:
+- first for bugs (hotkey F2)
+- second for impressions (hotkey F3)
+- third for suggestions (hotkey F4)
 
-The first survey layer can be toggled by pressing F2 and will open a limesurvey page with some fields to make a bug report.
-
-The second survey layer can be toggled by pressing F3 and will open a limesurvey page with more fields to say something about the own impressions in relation to the game.
+The survey layer can be toggled by pressing a hotkey and will open a limesurvey page with some fields to make a report.
 
 ### System ###
 
