@@ -9,13 +9,6 @@ The game should contain a GPLv3 license because MKelm has good experiences with 
 
 The GPL license allows modifications in any form from the beginning. But it allows you to join the development team too, at every time. If you are a web developer and know something about HTML, CSS, JavaScript it should be easy to start with it. If you want to learn these techniques you are invited. You can contact MKelm to get a wiki article for learning resources or you can write your own if you have the experience. Of course, if you are interested in the game and have good ideas or can make graphics/sounds you can participate the project too. If you want to learn something about graphic/sound creation, you can contact MKelm too, to get an learning article about it, but it will be a rudimentary article. If you have more experience in these topics, you can make a nice article about it on your own, you are invited.
 
-List of free job positions in the MCT Team:
-- 2D GFX artist for concepts / planets / products / UI elements and more
-- Sound artist for background music and events / effects
-- Story/Concept co-writers
-- Game logic programmer JavaScript
-- Graphic logic programmer Javascript with pixi.js 
-
 MKelm is maintaining the concept/story development in the wiki, you can join this process by adding / commenting issues for the concept/story milestones. You should not edit wiki articles about the concept/story directly. New wiki articles and wiki changes are better for the later development process. Then you can help to develop algorithms and solutions for the game in the wiki or with issues too. So you do not need knowledge about specific languages or the engine/framework absolutely, to do this.
 
 If you want to participate in the wiki and in the issues you need an account only. GitHub.com allows to add comments/discussions inside the source code too. If you want to join the source code development or want to add graphics, sounds for the game library you need to fork the project into your own account. After you have changed/added something you can [make a pull request](https://github.com/mctteam/mct/issues/23#issuecomment-21747431) to the main repository, to get your contents into it. Please read the help topics on GitHub.com to get more information about it. More about the issues interface [here](https://github.com/MKelm/mct/wiki/Issues). If you participate the developing progress you will become a member in the [mctteam](https://github.com/mctteam?tab=members).
